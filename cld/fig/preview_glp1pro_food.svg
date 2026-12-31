@@ -1,0 +1,185 @@
+<svg font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" viewBox="159 33 1518 894" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(21.6 675.98)">
+<g id="n0" class="node">
+<g id="a_n0"><a >
+<path fill="none" stroke="#1a1a1a" stroke-width="1.2" d="M377.41,-620.46C377.41,-620.46 259.41,-620.46 259.41,-620.46 253.41,-620.46 247.41,-614.46 247.41,-608.46 247.41,-608.46 247.41,-596.46 247.41,-596.46 247.41,-590.46 253.41,-584.46 259.41,-584.46 259.41,-584.46 377.41,-584.46 377.41,-584.46 383.41,-584.46 389.41,-590.46 389.41,-596.46 389.41,-596.46 389.41,-608.46 389.41,-608.46 389.41,-614.46 383.41,-620.46 377.41,-620.46"/>
+<text text-anchor="middle" x="318.41" y="-599.36" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#1a1a1a">Appetite and hunger</text>
+</a>
+</g>
+</g>
+<g id="n3" class="node">
+<g id="a_n3"><a >
+<path fill="#FFFFFF" stroke="#1a1a1a" stroke-width="1.2" d="M258.2,-286.79C258.2,-286.79 154.2,-286.79 154.2,-286.79 148.2,-286.79 142.2,-280.79 142.2,-274.79 142.2,-274.79 142.2,-262.79 142.2,-262.79 142.2,-256.79 148.2,-250.79 154.2,-250.79 154.2,-250.79 258.2,-250.79 258.2,-250.79 264.2,-250.79 270.2,-256.79 270.2,-262.79 270.2,-262.79 270.2,-274.79 270.2,-274.79 270.2,-280.79 264.2,-286.79 258.2,-286.79"/>
+<text text-anchor="middle" x="206.2" y="-273.19" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#1a1a1a">Food cravings and</text>
+<text text-anchor="middle" x="206.2" y="-258.19" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#1a1a1a">food noise</text>
+</a>
+</g>
+</g>
+<g id="e7" class="edge">
+<g id="a_e7"><a >
+<path fill="none" stroke="#c62828" stroke-width="1.4" d="M306.84,-584.22C203.78,-421.7 197.3,-407.15 204.51,-294.09"/>
+<polygon fill="#c62828" stroke="#c62828" stroke-width="1.4" points="206.97,-294 204.98,-286.86 202.08,-293.68 206.97,-294"/>
+</a>
+</g>
+</g>
+<g id="n4" class="node">
+<g id="a_n4"><a >
+<path fill="#FFFFFF" stroke="#1a1a1a" stroke-width="1.2" d="M483.64,-488.83C483.64,-488.83 366.64,-488.83 366.64,-488.83 360.64,-488.83 354.64,-482.83 354.64,-476.83 354.64,-476.83 354.64,-464.83 354.64,-464.83 354.64,-458.83 360.64,-452.83 366.64,-452.83 366.64,-452.83 483.64,-452.83 483.64,-452.83 489.64,-452.83 495.64,-458.83 495.64,-464.83 495.64,-464.83 495.64,-476.83 495.64,-476.83 495.64,-482.83 489.64,-488.83 483.64,-488.83"/>
+<text text-anchor="middle" x="425.14" y="-467.73" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#1a1a1a">Food intake and diet</text>
+</a>
+</g>
+</g>
+<g id="p0" class="edge">
+<g id="a_p0"><a >
+<path fill="none" stroke="#1f5fa8" stroke-width="2.4" stroke-dasharray="1,5" d="M323.52,-584.19C336.98,-537.1 344.11,-526.13 392.12,-493.07"/>
+<polygon fill="#1f5fa8" stroke="#1f5fa8" stroke-width="2.4" points="393.78,-494.9 398.18,-488.93 391.01,-490.86 393.78,-494.9"/>
+</a>
+</g>
+</g>
+<g id="n1" class="node">
+<g id="a_n1"><a >
+<path fill="#FFFFFF" stroke="#1a1a1a" stroke-width="1.6" d="M659.02,-615.65C659.02,-615.65 571.02,-615.65 571.02,-615.65 565.02,-615.65 559.02,-609.65 559.02,-603.65 559.02,-603.65 559.02,-591.65 559.02,-591.65 559.02,-585.65 565.02,-579.65 571.02,-579.65 571.02,-579.65 659.02,-579.65 659.02,-579.65 665.02,-579.65 671.02,-585.65 671.02,-591.65 671.02,-591.65 671.02,-603.65 671.02,-603.65 671.02,-609.65 665.02,-615.65 659.02,-615.65"/>
+<text text-anchor="middle" x="615.02" y="-594.15" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="15.00" fill="#1a1a1a">Body weight</text>
+</a>
+</g>
+</g>
+<g id="h4" class="edge">
+<g id="a_h4"><a >
+<path fill="none" stroke="#c62828" stroke-width="1.3" stroke-dasharray="5,2" d="M574.76,-615.67C497.83,-649.21 473.32,-650.88 381.46,-622.63"/>
+<polygon fill="#c62828" stroke="#c62828" stroke-width="1.3" points="382.14,-620.27 374.73,-620.54 380.69,-624.95 382.14,-620.27"/>
+</a>
+</g>
+</g>
+<g id="n5" class="node">
+<g id="a_n5"><a >
+<path fill="#FFFFFF" stroke="#1a1a1a" stroke-width="1.6" d="M496.3,-354.03C496.3,-354.03 366.3,-354.03 366.3,-354.03 360.3,-354.03 354.3,-348.03 354.3,-342.03 354.3,-342.03 354.3,-324.03 354.3,-324.03 354.3,-318.03 360.3,-312.03 366.3,-312.03 366.3,-312.03 496.3,-312.03 496.3,-312.03 502.3,-312.03 508.3,-318.03 508.3,-324.03 508.3,-324.03 508.3,-342.03 508.3,-342.03 508.3,-348.03 502.3,-354.03 496.3,-354.03"/>
+<text text-anchor="middle" x="431.3" y="-339.03" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="15.00" fill="#1a1a1a">GLP&#45;1 receptor</text>
+<text text-anchor="middle" x="431.3" y="-320.03" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="15.00" fill="#1a1a1a">agonist treatment</text>
+</a>
+</g>
+</g>
+<g id="h1" class="edge">
+<g id="a_h1"><a >
+<path fill="none" stroke="#1f5fa8" stroke-width="1.3" stroke-dasharray="5,2" d="M606.64,-579.53C579.81,-533.81 497,-413.94 455.42,-359.97"/>
+<polygon fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.3" points="457.27,-358.36 451.04,-354.34 453.4,-361.37 457.27,-358.36"/>
+</a>
+</g>
+</g>
+<g id="n7" class="node">
+<g id="a_n7"><a >
+<path fill="none" stroke="#1a1a1a" stroke-width="1.2" d="M757.41,-370.41C757.41,-370.41 648.41,-370.41 648.41,-370.41 642.41,-370.41 636.41,-364.41 636.41,-358.41 636.41,-358.41 636.41,-346.41 636.41,-346.41 636.41,-340.41 642.41,-334.41 648.41,-334.41 648.41,-334.41 757.41,-334.41 757.41,-334.41 763.41,-334.41 769.41,-340.41 769.41,-346.41 769.41,-346.41 769.41,-358.41 769.41,-358.41 769.41,-364.41 763.41,-370.41 757.41,-370.41"/>
+<text text-anchor="middle" x="702.91" y="-356.81" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#1a1a1a">Hunger and satiety</text>
+<text text-anchor="middle" x="702.91" y="-341.81" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#1a1a1a">levels</text>
+</a>
+</g>
+</g>
+<g id="e9" class="edge">
+<g id="a_e9"><a >
+<path fill="none" stroke="#1f5fa8" stroke-width="1.4" d="M629.42,-579.38C704.69,-483.69 710.2,-471 704.54,-377.81"/>
+<polygon fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.4" points="706.98,-377.49 704.1,-370.66 702.09,-377.79 706.98,-377.49"/>
+</a>
+</g>
+</g>
+<g id="h2" class="edge">
+<g id="a_h2"><a >
+<path fill="none" stroke="#1f5fa8" stroke-width="1.3" stroke-dasharray="5,2" d="M220.43,-287.11C255.33,-324.2 345.27,-407.61 393.54,-448.09"/>
+<polygon fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.3" points="392.26,-450.21 399.21,-452.8 395.4,-446.45 392.26,-450.21"/>
+</a>
+</g>
+</g>
+<g id="e5" class="edge">
+<g id="a_e5"><a >
+<path fill="none" stroke="#1f5fa8" stroke-width="3.8" d="M475.77,-488.87C552.59,-516.86 567.49,-527.67 599.05,-573.78"/>
+<polygon fill="#1f5fa8" stroke="#1f5fa8" stroke-width="3.8" points="597.03,-575.16 602.99,-579.58 601.08,-572.41 597.03,-575.16"/>
+</a>
+</g>
+</g>
+<g id="e8" class="edge">
+<g id="a_e8"><a >
+<path fill="none" stroke="#c62828" stroke-width="1.4" d="M410.91,-452.51C376.01,-415.42 286.07,-332.02 237.8,-291.54"/>
+<polygon fill="#c62828" stroke="#c62828" stroke-width="1.4" points="239.07,-289.41 232.13,-286.82 235.94,-293.18 239.07,-289.41"/>
+</a>
+</g>
+</g>
+<g id="e2" class="edge">
+<g id="a_e2"><a >
+<path fill="none" stroke="#c62828" stroke-width="4.4" d="M410.33,-354.21C327.1,-438.7 321.86,-452.77 318.96,-576.94"/>
+<polygon fill="#c62828" stroke="#c62828" stroke-width="4.4" points="316.27,-577.05 318.8,-584.11 321.65,-577.17 316.27,-577.05"/>
+</a>
+</g>
+</g>
+<g id="e0" class="edge">
+<g id="a_e0"><a >
+<path fill="none" stroke="#c62828" stroke-width="4.4" d="M441.48,-354.17C470.61,-402.94 553.57,-522.74 593.39,-573.92"/>
+<polygon fill="#c62828" stroke="#c62828" stroke-width="4.4" points="591.35,-575.69 597.8,-579.52 595.59,-572.36 591.35,-575.69"/>
+</a>
+</g>
+</g>
+<g id="e3" class="edge">
+<g id="a_e3"><a >
+<path fill="none" stroke="#c62828" stroke-width="4.4" d="M386.52,-311.96C330.51,-285.81 303.35,-274.49 277.39,-270.12"/>
+<polygon fill="#c62828" stroke="#c62828" stroke-width="4.4" points="277.76,-267.45 270.44,-269.1 276.98,-272.78 277.76,-267.45"/>
+</a>
+</g>
+</g>
+<g id="e1" class="edge">
+<g id="a_e1"><a >
+<path fill="none" stroke="#c62828" stroke-width="4.4" d="M422,-354.2C411.18,-380.69 411.53,-393.51 420.67,-445.78"/>
+<polygon fill="#c62828" stroke="#c62828" stroke-width="4.4" points="418.03,-446.28 421.9,-452.71 423.33,-445.35 418.03,-446.28"/>
+</a>
+</g>
+</g>
+<g id="n6" class="node">
+<g id="a_n6"><a >
+<path fill="none" stroke="#1a1a1a" stroke-width="1.2" d="M191.39,-566.94C191.39,-566.94 84.39,-566.94 84.39,-566.94 78.39,-566.94 72.39,-560.94 72.39,-554.94 72.39,-554.94 72.39,-542.94 72.39,-542.94 72.39,-536.94 78.39,-530.94 84.39,-530.94 84.39,-530.94 191.39,-530.94 191.39,-530.94 197.39,-530.94 203.39,-536.94 203.39,-542.94 203.39,-542.94 203.39,-554.94 203.39,-554.94 203.39,-560.94 197.39,-566.94 191.39,-566.94"/>
+<text text-anchor="middle" x="137.89" y="-553.34" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#1a1a1a">General food liking</text>
+<text text-anchor="middle" x="137.89" y="-538.34" font-family="Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#1a1a1a">and preference</text>
+</a>
+</g>
+</g>
+<g id="e6" class="edge">
+<g id="a_e6"><a >
+<path fill="none" stroke="#c62828" stroke-width="3.2" d="M375.89,-354.08C227.38,-411.06 211.09,-425.06 152.08,-524.8"/>
+<polygon fill="#c62828" stroke="#c62828" stroke-width="3.2" points="149.95,-523.59 148.5,-530.86 154.17,-526.08 149.95,-523.59"/>
+</a>
+</g>
+</g>
+<g id="e4" class="edge">
+<g id="a_e4"><a >
+<path fill="none" stroke="#c62828" stroke-width="4.4" d="M506.71,-312C572.31,-295.72 597.16,-300.16 660.27,-330.96"/>
+<polygon fill="#c62828" stroke="#c62828" stroke-width="4.4" points="659.44,-333.55 666.91,-334.22 661.82,-328.71 659.44,-333.55"/>
+</a>
+</g>
+</g>
+<g id="p2" class="edge">
+<g id="a_p2"><a >
+<path fill="none" stroke="#1f5fa8" stroke-width="2.4" stroke-dasharray="1,5" d="M193.06,-530.94C228.29,-519.95 260.51,-511.54 347.44,-490.01"/>
+<polygon fill="#1f5fa8" stroke="#1f5fa8" stroke-width="2.4" points="348.14,-492.36 354.35,-488.3 346.96,-487.61 348.14,-492.36"/>
+</a>
+</g>
+</g>
+<g id="p1" class="edge">
+<g id="a_p1"><a >
+<path fill="none" stroke="#1f5fa8" stroke-width="2.4" stroke-dasharray="1,5" d="M636.35,-353.39C552.4,-356.45 530.79,-370.5 449.58,-447.53"/>
+<polygon fill="#1f5fa8" stroke="#1f5fa8" stroke-width="2.4" points="447.53,-446.1 444.15,-452.69 450.91,-449.65 447.53,-446.1"/>
+</a>
+</g>
+</g>
+<text text-anchor="middle" x="206.32" y="-421.8" font-size="21" font-weight="700" fill="#c62828" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−</text>
+<text text-anchor="middle" x="358.2" y="-528.1" font-size="21" font-weight="700" fill="#1f5fa8" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+</text>
+<text text-anchor="middle" x="466.04" y="-643.6" font-size="21" font-weight="700" fill="#c62828" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−</text>
+<text text-anchor="middle" x="544.4" y="-461" font-size="21" font-weight="700" fill="#1f5fa8" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+</text>
+<text text-anchor="middle" x="703" y="-478.8" font-size="21" font-weight="700" fill="#1f5fa8" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+</text>
+<text text-anchor="middle" x="247.4" y="-321.8" font-size="21" font-weight="700" fill="#1f5fa8" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+</text>
+<text text-anchor="middle" x="542.91" y="-525.8" font-size="21" font-weight="700" fill="#1f5fa8" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+</text>
+<text text-anchor="middle" x="323.6" y="-326.6" font-size="12.5" font-weight="700" fill="#c62828" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">− mixed</text>
+<text text-anchor="middle" x="294.5" y="-460.9" font-size="12.5" font-weight="700" fill="#c62828" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">− mixed</text>
+<text text-anchor="middle" x="451.3" y="-384.8" font-size="21" font-weight="700" fill="#c62828" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−</text>
+<text text-anchor="middle" x="303.68" y="-284.1" font-size="21" font-weight="700" fill="#c62828" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−</text>
+<text text-anchor="middle" x="403.02" y="-405.6" font-size="21" font-weight="700" fill="#c62828" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−</text>
+<text text-anchor="middle" x="243.91" y="-424.6" font-size="21" font-weight="700" fill="#c62828" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−</text>
+<text text-anchor="middle" x="582.17" y="-305.9" font-size="21" font-weight="700" fill="#c62828" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−</text>
+<text text-anchor="middle" x="232.7" y="-524.3" font-size="21" font-weight="700" fill="#1f5fa8" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+</text>
+<text text-anchor="middle" x="534.2" y="-391.5" font-size="21" font-weight="700" fill="#1f5fa8" stroke="#FFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+</text>
+</g>
+</svg>

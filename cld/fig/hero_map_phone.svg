@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="172 186 438 330" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1A1A1A"><title>Map of flavored tobacco restrictions with one feedback loop lit</title>
+<g opacity=".2">
+<path d="M307.7 239.3A129.6 129.6 0 0 0 266.2 285.1" fill="none" stroke="#1F5FBF" stroke-width="5.4"/><path d="M260.3 297.5L260.5 279.9L274.1 286.4Z" fill="#1F5FBF"/>
+<path d="M440.2 241.9A211 211 0 0 1 541.1 411" fill="none" stroke="#C62828" stroke-width="5.4"/><path d="M541.3 424.7L533.4 408.9L548.4 408.5Z" fill="#C62828"/>
+<path d="M422.4 240.8A63 63 0 0 1 445 288.3" fill="none" stroke="#C62828" stroke-width="5.4"/><path d="M443.7 302L437.5 285.5L452.4 286.6Z" fill="#C62828"/>
+<path d="M527.2 471.9A91.5 91.5 0 0 1 379.9 473.7" fill="none" stroke="#1F5FBF" stroke-width="3.0"/><path d="M373.9 464.8L385.8 471.8L376.1 478.4Z" fill="#1F5FBF"/>
+<path d="M251.3 344.9A127.8 127.8 0 0 1 280.7 402.1" fill="none" stroke="#C62828" stroke-width="1.5"/><path d="M282.3 410.6L276.3 401.6L284.5 399.9Z" fill="#C62828"/>
+</g>
+<path d="M349.7 241A140.4 140.4 0 0 0 307.6 397.9" fill="none" stroke="#C62828" stroke-width="5.4"/><path d="M313 410.6L299.9 398.7L313.8 392.9Z" fill="#C62828"/><text x="316" y="388.4" font-size="21" font-weight="700" fill="#C62828">−</text>
+<path d="M367.3 417.3A148.4 148.4 0 0 0 398.1 366.4" fill="none" stroke="#1F5FBF" stroke-width="3.0"/><path d="M401.3 356.2L403.1 369.9L391.9 366.3Z" fill="#1F5FBF"/><text x="382.1" y="379.5" font-size="21" font-weight="700" fill="#1F5FBF">+</text>
+<path d="M396.4 308.7A88 88 0 0 1 372.4 255.7" fill="none" stroke="#1F5FBF" stroke-width="2.8" stroke-dasharray="6 5"/><path d="M372.1 247.1L376.8 256.9L368.4 257.3Z" fill="#1F5FBF"/><text x="363.9" y="276.8" font-size="21" font-weight="700" fill="#1F5FBF">+</text>
+<rect x="304.4" y="192.3" width="158.2" height="51.0" rx="9" fill="#FFF" stroke="#1A1A1A" stroke-width="2.8"/>
+<text x="383.5" y="214.4" font-weight="700" font-size="14.6">Flavored tobacco</text>
+<text x="383.5" y="231.4" font-weight="700" font-size="14.6">product restrictions</text>
+<rect x="265.6" y="413.7" width="129.4" height="48.0" rx="9" fill="#FFF" stroke="#1A1A1A" stroke-width="1.5"/>
+<text x="330.3" y="434.3">Menthol cigarette</text>
+<text x="330.3" y="451.3">consumption</text>
+<rect x="178.5" y="300.6" width="102.2" height="48.0" rx="9" fill="#FFF" stroke="#BDBDBD" stroke-width="1.1"/>
+<text x="229.6" y="321.2" fill="#757575">Tobacco use</text>
+<text x="229.6" y="338.2" fill="#757575">cessation</text>
+<rect x="474.5" y="427.8" width="129.4" height="48.0" rx="9" fill="#FFF" stroke="#BDBDBD" stroke-width="1.1"/>
+<text x="539.2" y="448.4" fill="#757575">Menthol cigarette</text>
+<text x="539.2" y="465.4" fill="#757575">availability</text>
+<rect x="382.0" y="305.1" width="97.5" height="48.0" rx="9" fill="#FFF" stroke="#1A1A1A" stroke-width="1.5"/>
+<text x="430.8" y="325.7">Youth</text>
+<text x="430.8" y="342.7">tobacco use</text>
+<path d="M336.8 329.1A15 15 0 1 0 355.5 324.3" transform="translate(349 338) scale(1.25) translate(-349 -338)" fill="none" stroke="#1A1A1A" stroke-width="1.5"/><path d="M345.6 322.9L357 320.5L355.9 328.4Z" transform="translate(349 338) scale(1.25) translate(-349 -338)"/><text x="349" y="342.3" font-size="12.5" font-weight="700">loop</text>
+<circle cx="303.7" cy="312.7" r="10.5" stroke="#FFF" stroke-width="2"/><text x="303.7" y="317.4" font-size="13.5" font-weight="700" fill="#FFF">1</text>
+<circle cx="398.2" cy="286.9" r="10.5" stroke="#FFF" stroke-width="2"/><text x="398.2" y="291.6" font-size="13.5" font-weight="700" fill="#FFF">2</text>
+</svg>
