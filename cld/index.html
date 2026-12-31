@@ -187,7 +187,7 @@ ul.plain { padding-left: 1.1rem; margin: .4rem 0; }
   <ul class="plain">
     <li>I compare the tool with human coders and with doctors on the same tasks.</li>
     <li>For the finished map, my yardstick is the findings that people coded by hand from the same papers.</li>
-    <li>An AI reader checks random findings without knowing which version of the map they come from.</li>
+    <li>Claude checks random findings without knowing which version of the map they come from.</li>
     <li>I write down what a change must reach before I score it, on more than one topic. If it misses, it stays out until a repaired version passes a new test.</li>
   </ul>
 
@@ -211,41 +211,6 @@ ul.plain { padding-left: 1.1rem; margin: .4rem 0; }
     <div class="stat"><div class="v">90 to 93%</div><div class="l">When an arrow has a direction, it is the coders’ direction: 90 to 92% for tobacco, 92 to 93% for the trials</div></div>
   </div>
   <p class="soft small">Newest version, three runs each, development data.</p>
-  <div class="charts">
-    <div class="chart">
-      <h4>Do the names of the boxes tell the finding right?</h4>
-      <div class="sub">120 random findings per version, 40 from each of three maps, old and new mixed. One AI reader, who did not know which was which, judged each finding by the names of the two boxes and the sign alone.</div>
-      <div class="keyrow"><span><i></i>December 30 version</span><span><i class="o"></i>newest version</span></div>
-      <div class="pair"><div class="bar cnt"><span class="lab">All three maps<span class="sr">, December 30 version</span></span><div class="track"><div class="fill" style="width:47.5%"></div></div><span class="val">57 of 120 (48%)</span></div>
-        <div class="bar cnt now"><span class="lab"><span class="sr">All three maps, newest version</span></span><div class="track"><div class="fill" style="width:70.0%"></div></div><span class="val">84 of 120 (70%)</span></div></div>
-      <div class="pair"><div class="bar cnt"><span class="lab">Food labels<span class="sr">, December 30 version</span></span><div class="track"><div class="fill" style="width:57.5%"></div></div><span class="val">23 of 40</span></div>
-        <div class="bar cnt now"><span class="lab"><span class="sr">Food labels, newest version</span></span><div class="track"><div class="fill" style="width:77.5%"></div></div><span class="val">31 of 40</span></div></div>
-      <div class="pair"><div class="bar cnt"><span class="lab">Antibiotic stewardship<span class="sr">, December 30 version</span></span><div class="track"><div class="fill" style="width:47.5%"></div></div><span class="val">19 of 40</span></div>
-        <div class="bar cnt now"><span class="lab"><span class="sr">Antibiotic stewardship, newest version</span></span><div class="track"><div class="fill" style="width:70.0%"></div></div><span class="val">28 of 40</span></div></div>
-      <div class="pair"><div class="bar cnt"><span class="lab">Seagrass<span class="sr">, December 30 version</span></span><div class="track"><div class="fill" style="width:37.5%"></div></div><span class="val">15 of 40</span></div>
-        <div class="bar cnt now"><span class="lab"><span class="sr">Seagrass, newest version</span></span><div class="track"><div class="fill" style="width:62.5%"></div></div><span class="val">25 of 40</span></div></div>
-      <div class="note">The AI reader here is not the model inside the tool. It is Claude, which helped me build the tool, so its readings may be a little kind. No person has read them yet.</div>
-      <div class="note">Each arrow also has a line that says exactly what was measured. With that line, the December 30 maps told 33 to 36 of 40 findings right on each map (an earlier reading).</div>
-    </div>
-    <div class="chart">
-      <h4>One week of work</h4>
-      <div class="sub">Findings coded by people that are on the map, counted by an older and slightly milder rule (development data)</div>
-      <div class="keyrow"><span><i></i>December 24, 2026</span><span><i class="o"></i>one week later</span></div>
-      <div class="bar cnt "><span class="lab">Tobacco review <span class="soft">117 of 334</span></span><div class="track"><div class="fill" style="width:35.0%"></div></div><span class="val">35%</span></div>
-      <div class="bar cnt now"><span class="lab">Tobacco review <span class="soft">169 to 170 of 334</span></span><div class="track"><div class="fill" style="width:50.6%"></div></div><span class="val">51%</span></div>
-      <div class="bar cnt "><span class="lab">Randomized trials <span class="soft">135 of 372</span></span><div class="track"><div class="fill" style="width:36.3%"></div></div><span class="val">36%</span></div>
-      <div class="bar cnt now"><span class="lab">Randomized trials <span class="soft">264 to 266 of 372</span></span><div class="track"><div class="fill" style="width:71.0%"></div></div><span class="val">71 to 72%</span></div>
-      <div class="note">Part of the gain comes from larger maps: a map with more arrows holds more findings.</div>
-    </div>
-    <div class="chart">
-      <h4>A topic the tool had never seen</h4>
-      <div class="sub">Food labels, 24 papers; 96 main findings that AI readers wrote down before the map existed. The bars show how many are on the map.</div>
-      <div class="bar cnt now"><span class="lab">On the first map</span><div class="track"><div class="fill" style="width:31.2%"></div></div><span class="val">30 of 96</span></div>
-      <div class="bar cnt now"><span class="lab">After I repaired the largest fault</span><div class="track"><div class="fill" style="width:59.4%"></div></div><span class="val">57 of 96</span></div>
-      <div class="note">By the second map the topic was no longer new to the tool. A new test on a topic it has never seen is planned.</div>
-    </div>
-  </div>
-
   <h2 id="compute">Compute and time</h2>
   <p class="soft small">One NVIDIA RTX PRO 6000 GPU (96 GB) on UNC's Longleaf cluster, running Gemma 4 31B (open weights). Running the tool needs no paid AI service.</p>
   <table class="ctab">
@@ -282,7 +247,8 @@ ul.plain { padding-left: 1.1rem; margin: .4rem 0; }
   <h2 id="limits">Limits</h2>
   <ul>
     <li>The maps summarize what studies reported, not causal proof. An arrow can rest on associations, and its strength shows the number of papers, not an effect size.</li>
-    <li>By the names of the boxes alone, 3 in 10 findings are still told wrong or too vaguely on the newest version. Open an arrow first.</li>
+    <li>The names of the boxes alone can mislead. On random findings, Claude called them right for about half on the maps shown here and for 7 in 10 on the newest version. Open an arrow first.</li>
+    <li>New topics are harder. On the first one it had never seen, 30 of 96 main findings stood on the first map.</li>
     <li>Dashed arrows are the model’s guesses, and no paper in the set tested them. By an AI check, an expert would not draw about one in five of them.</li>
     <li>The three new maps on this page are the December 30 version. Maps made with the newest version will follow.</li>
     <li>The excerpts are short. Read the papers before you rely on an arrow.</li>
