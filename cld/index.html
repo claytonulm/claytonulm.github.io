@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research papers into a knowledge graph you can check | Clayton Ulm</title>
-<meta name="description" content="Clayton Ulm built a tool that reads research papers and draws what they found as a knowledge graph. Every solid arrow opens the papers behind it. Maps on tobacco, food labels, seagrass and GLP-1 drugs.">
-<meta property="og:title" content="I turn research papers into a knowledge graph you can check">
-<meta property="og:description" content="Every solid arrow opens the papers behind it. Dashed arrows are the model’s guesses. Tested against people: above them on one narrow step, and a finished map still misses many findings.">
+<title>I built a tool that turned 298 research papers into one map | Clayton Ulm</title>
+<meta name="description" content="It shows what keeps patients from specialty medicines, and what helps. Every solid arrow opens the papers behind it. Dashed arrows are the model’s guesses.">
+<meta property="og:title" content="I built a tool that turned 298 research papers into one map">
+<meta property="og:description" content="It shows what keeps patients from specialty medicines, and what helps. Every solid arrow opens the papers behind it. Dashed arrows are the model’s guesses.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://claytonulm.github.io/images/cld-maps-2026-12.jpg">
+<meta property="og:url" content="https://claytonulm.github.io/cld/">
+<meta property="og:image" content="https://claytonulm.github.io/cld/fig/og_card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="I built a tool that turned 298 research papers into one map. One dot for every full-text paper.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231A1A1A'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-weight='700' font-size='24' fill='%23ffffff' text-anchor='middle'%3ECU%3C/text%3E%3C/svg%3E">
 <style>
 :root {
@@ -25,7 +30,7 @@ a:hover { text-decoration-color: var(--ink); }
 .top { border-bottom: 1px solid var(--rule); }
 .top .wrap { display: flex; justify-content: space-between; align-items: baseline; padding-top: .9rem; padding-bottom: .9rem; gap: 1rem; flex-wrap: wrap; }
 .mark { font-weight: 700; text-decoration: none; }
-.top nav { display: flex; gap: 1.1rem; font-size: .92rem; flex-wrap: wrap; }
+.top nav { display: flex; gap: .95rem; font-size: .88rem; flex-wrap: wrap; }
 .top nav a { color: var(--soft); text-decoration: none; }
 .top nav a:hover { color: var(--ink); }
 h2 { font-size: 1.5rem; line-height: 1.25; margin: 3rem 0 .9rem; padding-top: 1.4rem; border-top: 1px solid var(--rule); text-wrap: balance; }
@@ -40,7 +45,7 @@ h3 { font-size: 1.05rem; margin: 1.4rem 0 .4rem; }
 .card { border: 1px solid var(--rule); border-radius: 8px; padding: 1rem 1.1rem; cursor: pointer; background: #FFF; text-align: left; font: inherit; color: inherit; }
 .card:hover, .card.on { border-color: var(--ink); }
 .cards .card { display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; }
-.card .prev { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; margin: 0 0 .7rem; padding-bottom: .6rem; border-bottom: 1px solid var(--rule); pointer-events: none; }
+.card .prev { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; margin: 0 0 .7rem; pointer-events: none; }
 .card .t { font-weight: 700; font-size: 1.05rem; }
 .card .d { color: var(--soft); font-size: .92rem; margin-top: .3rem; }
 a.card { text-decoration: none; }
@@ -68,11 +73,11 @@ a.card { text-decoration: none; }
 .up { color: var(--blue); font-weight: 700; } .down { color: var(--red); font-weight: 700; }
 .wf { margin: 1rem 0 1.2rem; }
 .wf .scroll { overflow-x: auto; border: 1px solid var(--rule); border-radius: 8px; padding: .5rem .4rem; background: #FFF; }
-.wf img { display: block; width: 100%; min-width: 44rem; height: auto; }
+.wf img { display: block; width: 100%; min-width: 66rem; height: auto; }
 .wf a { display: block; }
 .wf a + a img { border-top: 1px solid var(--rule); margin-top: .5rem; padding-top: .5rem; }
 .wf .hint { display: none; }
-@media (max-width: 47rem) { .wf .hint { display: block; } }
+@media (max-width: 70rem) { .wf .hint { display: block; } }
 .caption { max-width: 70ch; margin: .2rem 0 .6rem; }
 .legend { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .86rem; color: var(--soft); margin: .4rem 0 0; }
 .legend span::before { content: ""; display: inline-block; width: 1.6rem; height: 0; vertical-align: middle; margin-right: .35rem; border-top: 3px solid var(--blue); }
@@ -128,35 +133,42 @@ ul.plain { padding-left: 1.1rem; margin: .4rem 0; }
 :is(a, button, summary, input):focus-visible { outline: 3px solid var(--pos); outline-offset: 2px; border-radius: 3px; }
 :root { --pos: #1F5FBF; --neg: #C62828; }
 .skip { position: absolute; left: -9999px; } .skip:focus { left: 12px; top: 8px; z-index: 5; background: #FFF; padding: .5rem .8rem; border: 2px solid var(--ink); }
-.hero { display: grid; grid-template-columns: 25rem minmax(0, 1fr); grid-template-areas: "say pic" "proof pic"; grid-template-rows: auto 1fr; column-gap: 2.2rem; padding-top: 1.9rem; }
+.hero { display: grid; grid-template-columns: 27rem minmax(0, 1fr); grid-template-areas: "h h" "lede lede" "read read" "say pic" "with pic" "proof pic"; grid-template-rows: auto auto auto auto auto 1fr; column-gap: 2.4rem; padding-top: .8rem; }
+.hero h1 { grid-area: h; } .hero .lede { grid-area: lede; margin-bottom: .55rem; } .hero h1 { margin-bottom: .35rem; } .hero .read { grid-area: read; margin-bottom: .8rem; } .hero .with { grid-area: with; }
+.dots { display: block; width: 100%; height: auto; } .key { margin: .5rem 0 0; font-size: .95rem; line-height: 1.45; display: flex; flex-wrap: wrap; gap: .1rem 1.4rem; } .key i { display: inline-block; width: .65rem; height: .65rem; border-radius: 50%; margin-right: .4rem; } .pic .key { font-size: .88rem; margin-top: .3rem; }
+.proof p { margin: 0 0 .7rem; line-height: 1.5; } .proof b { display: block; font-size: 1.3rem; line-height: 1.3; }
+.map { position: relative; } .map > a { display: block; } .hit { position: absolute; border-radius: 8px; } .hit:hover { box-shadow: 0 0 0 2px var(--ink); } .narrow { display: none !important; }
 .hero .say1 { grid-area: say; } .hero .proof { grid-area: proof; } .hero .pic { grid-area: pic; margin: 0; }
-.who { margin: 0; font-size: .95rem; } .who .mark { font-size: 1rem; margin-right: .5rem; } .top nav a { color: var(--ink); } .top nav a:hover { text-decoration: underline; }
-.pic { position: relative; } .pic .ti { font-weight: 700; line-height: 1.35; margin-bottom: .9rem; } .pic .ti p { margin: 0 0 .25rem; } .pic .ti .ke { display: inline-block; font-weight: 400; font-size: .88rem; margin: 0 1.1rem 0 0; }
-h1 { font-size: 2.3rem; line-height: 1.12; letter-spacing: -.01em; margin: 0 0 .9rem; }
+.who { margin: 0; font-size: .88rem; } .who .mark { font-size: 1rem; margin-right: .5rem; } .top nav a { color: var(--ink); } .top nav a:hover { text-decoration: underline; }
+.pic .ti { font-weight: 700; font-size: 1.05rem; line-height: 1.35; margin: 0 0 .5rem; }
+h1 { font-size: 2.05rem; line-height: 1.15; letter-spacing: -.01em; margin: 0 0 .9rem; }
 .lede { font-size: 1.12rem; line-height: 1.5; margin: 0 0 1.1rem; }
 .go { display: inline-block; background: var(--ink); color: #FFF; font-weight: 700; font-size: 1.05rem; padding: .65rem 1.4rem; border-radius: 8px; text-decoration: none; }
 .go:hover { background: #000; text-decoration: underline; }
 .with { font-size: .9rem; margin: .8rem 0 0; }
-.proof { margin-top: 1.5rem; }
+.proof { margin-top: 1rem; }
 .stat .v { display: block; font-size: 1.9rem; line-height: 1.15; font-weight: 700; }
 .two { border-collapse: collapse; width: 100%; font-size: .9rem; line-height: 1.35; } .two th, .two td { text-align: left; vertical-align: top; padding: .45rem .8rem .5rem 0; } .two tr + tr > * { border-top: 1px solid var(--ink); } .two tr:first-child > * { padding: 0 .8rem .3rem 0; } .two th[scope=row] { width: 8rem; font-weight: 700; padding-top: .6rem; } .two td:last-child, .two th:last-child { padding-right: 0; } .two b { display: block; font-size: 1.45rem; line-height: 1.2; white-space: nowrap; }
 .proof .fine { font-size: .9rem; line-height: 1.45; margin: .3rem 0 0; } .part { display: none; }
-.pic > a { display: block; } .pic img { display: block; width: 100%; height: auto; }
-.pic figcaption { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem 1.6rem; margin-top: .9rem; font-size: .95rem; line-height: 1.45; }
+.pic img { display: block; width: 100%; height: auto; }
+.pic figcaption { display: grid; gap: .15rem; margin-top: .35rem; font-size: .9rem; line-height: 1.45; }
 .pic .k { display: flex; gap: .6rem; } .pic .k p { margin: 0; } .pic .num { width: 1.45rem; height: 1.45rem; font-size: .8rem; margin-top: .05rem; }
 .pos { color: var(--pos); font-weight: 700; } .neg { color: var(--neg); font-weight: 700; }
+.use { margin: 0 0 .8rem; line-height: 1.45; } .hero .flow { display: flex; align-items: center; gap: .6rem; margin: 0 0 .35rem; font-size: .95rem; } .flow svg { flex: none; }
+.votes { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .8rem; margin: .1rem 0 .3rem; font-size: .92rem; } .votes svg { flex: none; } .hero .ti { margin-bottom: .15rem; } .count { margin: 0; } .near { max-width: 46rem; margin: .2rem 0 0; }
+.hero .pic .key { gap: .1rem 1.1rem; }
 /* four steps */
 .four { list-style: none; margin: 1.2rem 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.6rem 2.4rem; }
 .four svg { display: block; width: 100%; max-width: 17rem; height: auto; margin-bottom: .6rem; font-family: var(--font); }
 .four h3 { display: flex; align-items: center; gap: .5rem; margin: 0 0 .2rem; font-size: 1.08rem; } .four p { margin: 0; line-height: 1.45; }
 /* folded parts */
-details.more { border-top: 1px solid var(--rule); } .folds { margin-top: 1.4rem; } details.more + h2, .folds + h2 { margin-top: 1.4rem; } .stats + details.more { margin-top: 1.4rem; }
+details.more { border-top: 1px solid var(--rule); } .folds { margin-top: 1.4rem; } details.more + h2, .folds + h2 { margin-top: 1.8rem; border-top: 0; } .stats + details.more { margin-top: 1.4rem; }
 details.more > summary { cursor: pointer; padding: .7rem 0; font-weight: 700; list-style: none; display: flex; gap: .6rem; align-items: center; }
 details.more > summary::-webkit-details-marker { display: none; }
 details.more > summary::before { content: ""; width: .5rem; height: .5rem; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(-45deg); flex: none; margin: 0 .15rem; }
 details.more[open] > summary::before { transform: rotate(45deg); }
 details.more > summary:hover { text-decoration: underline; text-underline-offset: 3px; }
-details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { margin-top: 0; }
+details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { margin-top: 0; } details.more .in > :is(p, ul, ol) { max-width: 42rem; }
 /* comparisons with people, one scale */
 .quad { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 2.2rem; margin: 1rem 0 .4rem; }
 .quad .chart { display: grid; grid-row: span 3; grid-template-rows: subgrid; margin-bottom: 1rem; }
@@ -164,6 +176,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
 .quad .chart .sub { margin: 0; color: var(--ink); font-size: .88rem; line-height: 1.4; } .quad .chart h3 { font-size: 1.02rem; margin: 0 0 .1rem; }
 .quad .track { box-shadow: inset 1px 0 var(--faint), inset -1px 0 var(--rule); height: 1.05rem; }
 .quad .bar { grid-template-columns: 1fr auto; gap: .1rem .5rem; margin: 0 0 .55rem; font-size: .92rem; line-height: 1.35; }
+.quad.big, .quad.two2 { grid-template-columns: 1fr 1fr; } .quad.big .ours .val { font-size: 1.9rem; line-height: 1.15; } .quad.big .ours .lab { align-self: end; }
 .quad .bar .val { grid-column: 2; grid-row: 1; align-self: end; } .quad .bar .track { grid-column: 1 / -1; grid-row: 2; }
 .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem 2.2rem; margin: 1rem 0 .9rem; }
 .stat .t2 { height: 1.05rem; margin: .3rem 0 .45rem; position: relative; box-shadow: inset 1px 0 var(--faint), inset -1px 0 var(--rule); }
@@ -176,60 +189,73 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
 .maps .card:hover .t, .cards .card:hover .t { text-decoration: underline; text-underline-offset: 3px; }
 #viewer:empty { display: none; } #viewer { scroll-margin-top: 1rem; }
 @media (max-width: 1000px) {
-  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "say" "proof" "pic"; grid-template-rows: none; padding-top: 1.4rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "h" "lede" "say" "read" "pic" "with" "proof"; grid-template-rows: none; padding-top: 1.4rem; } .hero .read { margin: 1.2rem 0 0; }
   .hero .pic { margin-top: 1.4rem; } h1 { max-width: 20em; } .proof { max-width: 34rem; }
   .four, .quad, .lim { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 640px) {
   .top .wrap { padding-top: .6rem; padding-bottom: .6rem; gap: .2rem 1rem; } .top nav { gap: .9rem; font-size: .9rem; }
   .hero { padding-top: 1rem; } .who { font-size: .88rem; } .who .long { display: none; } h1 { font-size: 1.75rem; margin-bottom: .55rem; } .lede { font-size: 1.02rem; line-height: 1.42; margin-bottom: .8rem; }
-  .proof { margin-top: 1rem; } .with { margin-top: .6rem; } .two { font-size: .84rem; } .two b { font-size: 1.35rem; } .two th[scope=row] { width: 6.6rem; } .two th, .two td { padding-right: .5rem; } .hero .pic { margin-top: .8rem; }
-  .pic .ti { position: static; max-width: none; margin-bottom: .5rem; } .pic .ti .ke { display: inline-block; margin-right: .6rem; font-size: .82rem; }
-  .pic figcaption, .maps, .quad, .four, .lim, .fin { grid-template-columns: minmax(0, 1fr); } .fin h3, .fin .h2nd, .fin .stat { grid-column: 1; grid-row: auto; } .fin .h2nd { margin-top: 1rem; } .part { display: inline; } .all { display: none; }
+  .sol { display: none; } .use { line-height: 1.4; } .proof { margin-top: 1rem; } .with { margin-top: 1.1rem; } .two { font-size: .84rem; } .two b { font-size: 1.35rem; } .two th[scope=row] { width: 6.6rem; } .two th, .two td { padding-right: .5rem; } .hero .read { margin-top: .9rem; } .hero .pic { margin-top: 1.2rem; } .votes svg { width: 250px; height: auto; margin-top: .25rem; }
+  .key { font-size: .88rem; gap: 0 1rem; } .wide { display: none !important; } .narrow { display: block !important; }
+  .top nav { gap: 0 .8rem; } .top nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 32px; } .top .wrap { padding-bottom: 0; }
+  .pic figcaption, .maps, .quad, .quad.big, .quad.two2, .four, .lim, .fin { grid-template-columns: minmax(0, 1fr); } .fin h3, .fin .h2nd, .fin .stat { grid-column: 1; grid-row: auto; } .fin .h2nd { margin-top: 1rem; } .part { display: inline; } .all { display: none; }
   .four { gap: 1.5rem; } .quad .chart { display: block; margin-bottom: 1.3rem; } h2 { margin-top: 2.2rem; font-size: 1.35rem; }
+}
+@media (max-width: 380px) { .key { font-size: .8rem; } .top nav { gap: 0 .5rem; font-size: .82rem; } }
+@media print {
+  h2, h3 { break-after: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } .top nav, .skip { display: none; }
+  .chart, .stat, .card, .lim > div, .four li { break-inside: avoid; }
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <header class="top"><div class="wrap">
-  <p class="who"><a class="mark" href="../">Clayton Ulm</a> doctoral student<span class="long"> in Health Behavior</span>, UNC Chapel Hill</p>
-  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#accuracy">Accuracy</a><a href="#maps">Maps</a><a href="#limits">Limits</a><a href="../cv.pdf">CV</a></nav>
+  <p class="who"><a class="mark" href="../">Clayton Ulm</a> doctoral student<span class="long"> in Health Behavior</span>, UNC Chapel Hill<span class="long">; data analyst, Stanford Food Policy Lab</span></p>
+  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#accuracy">Accuracy</a><a href="#maps">Maps</a><a href="#limits">Limits</a><a href="../cv.pdf">CV</a><a href="mailto:rulm@unc.edu">Email</a></nav>
 </div></header>
 
 <main id="main">
 <div class="wrap">
   <div class="hero">
+    <h1>I built a tool that turned 298 research papers into one map</h1>
+    <p class="lede">It shows what keeps patients from specialty medicines, and what helps. <span class="sol">Every solid arrow opens its papers.</span></p>
+    <div class="read">
+      <picture><source media="(max-width: 640px)" srcset="fig/papers_dots_phone.svg" width="340" height="158"><img class="dots" src="fig/papers_dots.svg" width="1040" height="65" alt="399 dots, one for every full-text paper. 298 are black: they had findings on the topic and are in the map. The other 101 are gray."></picture>
+      <p class="key"><span><b>Every dot is a full-text paper.</b></span> <span><i style="background:#1A1A1A"></i>298 had findings on this topic: they made the map</span> <span><i style="background:#C4C4C4"></i>101 did not</span></p>
+    </div>
     <div class="say1">
-      <h1>I turn research papers into a knowledge graph you can check</h1>
-      <p class="lede">See what changes what, where studies disagree and what the papers leave open.</p>
+      <p class="use">For evidence and access work: see which barriers many papers support, and check the sentences behind them.</p>
       <a class="go" href="maps/specialty-medicines.html">Open this map</a>
-      <p class="with">I built it with Claude, an AI coding assistant. It runs on Gemma&nbsp;4&nbsp;31B, an open-weights language model.</p>
     </div>
-    <div class="proof">
-      <table class="two">
-        <tr><td></td><th scope="col">Tobacco review</th><th scope="col">Clinical trials</th></tr>
-        <tr><th scope="row">One finding’s direction read right</th><td><b>94.4%</b>human coders 87.9%<br>without passage 85.8%</td><td><b>93.0%</b>doctors 90.0%</td></tr>
-        <tr><th scope="row">Hand-coded findings on a finished map</th><td><b>48 to 51%</b></td><td><b>70 to 71%</b></td></tr>
-      </table>
-      <p class="fine">Map scores: newest version, on data I built it with. <a href="#limits">Limits</a></p>
-    </div>
+    <p class="with">In my research at UNC I make causal loop diagrams and meta-analyses. I built this tool with Claude, an AI coding assistant.</p>
     <figure class="pic">
-      <div class="ti"><p><span class="all">298 papers on access to specialty medicines, one map</span><span class="part">Part of a map of 298 papers on access to specialty medicines</span></p><p class="ke"><span class="pos">Blue +</span> more leads to more</p><p class="ke"><span class="neg">Red −</span> more leads to less</p></div>
-      <a href="maps/specialty-medicines.html#loop-35571502-1"><picture><source media="(max-width: 640px)" srcset="fig/hero_medicines_phone.svg" width="340" height="449"><img src="fig/hero_medicines.svg" width="678" height="371" alt="Part of the finished map of access to specialty medicines with one feedback loop lit. More patient cost sharing leads to less medication adherence, a thick red arrow with 17 of 21 papers. Financial assistance programs lead to less patient cost sharing. Two dashed arrows lead from adherence over pharmacy costs back to the assistance programs."></picture></a>
+      <p class="flow"><svg viewBox="0 0 24 30" width="19" height="24" aria-hidden="true"><path d="M12 0V20" stroke="#1A1A1A" stroke-width="2"/><path d="M12 29L5.500 17.500h13z" fill="#1A1A1A"/></svg><span><b>11,008 findings</b>, one map. Here is a part of it.</span></p>
+      <p class="ti">Patients who paid more were less likely to take their medicine</p>
+      <p class="votes"><svg viewBox="0 0 270 10" width="189" height="7" role="img" aria-label="21 dots, one for every paper behind arrow 1: 17 red, 1 blue, 3 gray"><circle cx="5" cy="5" r="5" fill="#C62828"/><circle cx="18" cy="5" r="5" fill="#C62828"/><circle cx="31" cy="5" r="5" fill="#C62828"/><circle cx="44" cy="5" r="5" fill="#C62828"/><circle cx="57" cy="5" r="5" fill="#C62828"/><circle cx="70" cy="5" r="5" fill="#C62828"/><circle cx="83" cy="5" r="5" fill="#C62828"/><circle cx="96" cy="5" r="5" fill="#C62828"/><circle cx="109" cy="5" r="5" fill="#C62828"/><circle cx="122" cy="5" r="5" fill="#C62828"/><circle cx="135" cy="5" r="5" fill="#C62828"/><circle cx="148" cy="5" r="5" fill="#C62828"/><circle cx="161" cy="5" r="5" fill="#C62828"/><circle cx="174" cy="5" r="5" fill="#C62828"/><circle cx="187" cy="5" r="5" fill="#C62828"/><circle cx="200" cy="5" r="5" fill="#C62828"/><circle cx="213" cy="5" r="5" fill="#C62828"/><circle cx="226" cy="5" r="5" fill="#1F5FBF"/><circle cx="239" cy="5" r="5" fill="#C4C4C4"/><circle cx="252" cy="5" r="5" fill="#C4C4C4"/><circle cx="265" cy="5" r="5" fill="#C4C4C4"/></svg><span><b>17 of 21 papers</b> found <span class="neg">less</span>, 1 <span class="pos">more</span>, 3 no difference</span></p>
+      <div class="map"><a href="maps/specialty-medicines.html"><picture><source media="(max-width: 640px)" srcset="fig/hero_medicines_phone.svg" width="340" height="449"><img src="fig/hero_medicines.svg" width="678" height="371" alt="Part of the finished map of access to specialty medicines. More patient cost sharing leads to less medication adherence, a thick red arrow with 17 of 21 papers. Financial assistance programs lead to less patient cost sharing. Two dashed arrows lead from adherence over pharmacy costs back to the assistance programs."></picture></a><a class="hit wide" href="maps/specialty-medicines.html#arrow-0" aria-label="Arrow 1: patient cost sharing, less medication adherence. Open its papers" style="left:67.3%;top:45.8%;width:20.6%;height:18.9%"></a><a class="hit wide" href="maps/specialty-medicines.html#dashed-2" aria-label="A guess: medication adherence, more pharmacy costs" style="left:59.7%;top:14.6%;width:25.1%;height:22.1%"></a><a class="hit wide" href="maps/specialty-medicines.html#arrow-1" aria-label="Financial assistance programs, less patient cost sharing. Open its papers" style="left:22.4%;top:40.4%;width:27.7%;height:20.5%"></a><a class="hit wide" href="maps/specialty-medicines.html#dashed-6" aria-label="A guess: pharmacy costs, more financial assistance programs" style="left:21.5%;top:3.8%;width:18.9%;height:23.2%"></a><a class="hit narrow" href="maps/specialty-medicines.html#arrow-0" aria-label="Arrow 1: patient cost sharing, less medication adherence. Open its papers" style="left:41.2%;top:40.5%;width:32.4%;height:45.9%"></a><a class="hit narrow" href="maps/specialty-medicines.html#dashed-7" aria-label="A guess: patient cost sharing, more financial assistance programs" style="left:33.5%;top:16.0%;width:14.7%;height:12.0%"></a><a class="hit narrow" href="maps/specialty-medicines.html#arrow-1" aria-label="Financial assistance programs, less patient cost sharing. Open its papers" style="left:60.6%;top:10.2%;width:15.9%;height:17.4%"></a></div>
+      <p class="key"><span><span class="pos">Blue +</span> more leads to more</span> <span><span class="neg">Red −</span> more leads to less</span> <span>Dashed: the model’s guess</span></p>
       <figcaption>
-        <div class="k"><span class="num">1</span><p><a href="maps/specialty-medicines.html#arrow-0">Solid arrows</a> open their papers: “Higher copay amounts were associated with a higher likelihood of abandonment.” <a href="https://doi.org/10.1186/s12913-017-2373-2">BMC Health Serv Res&nbsp;2017</a></p></div>
-        <div class="k"><span class="num">2</span><p>Dashed arrows are the model’s guesses. No paper here tested them.</p></div>
+        <div class="k"><span class="num">1</span><p>“Higher copays were associated with lower adherence.” <a href="https://doi.org/10.1186/s12913-017-2373-2">BMC Health Serv Res&nbsp;2017</a></p></div>
+        <p class="count">A count of papers, not the size of the effect.</p>
       </figcaption>
     </figure>
+    <div class="proof">
+      <p><b>93 to 94 of 100</b> times right on one step: does a finding say more or less? People: 88 to 90.</p>
+      <p><b>282 of 511</b> solid arrows held when Claude, not a person, checked them. The others are not in the pictures.</p>
+      <p>A finished map still misses a lot: it shows about half to 70% of the findings that people noted by hand. <a href="#accuracy">How I tested it</a></p>
+    </div>
   </div>
 
-  <h2 id="how">Every solid arrow opens the papers behind it</h2>
+  <h2 id="how">From paper to map in four steps</h2>
+  <p>The tool reads with Gemma&nbsp;4&nbsp;31B, an open-weights language model.</p>
   <ol class="four">
-    <li><svg viewBox="0 0 236 112" role="img" aria-label="A paper turns into one finding: menthol ban, less menthol use, with its sentence" font-size="13" fill="#1A1A1A"><path transform="translate(-8 30) scale(0.2031)" d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/><path d="M48 56L66 56" stroke="#1A1A1A" stroke-width="1.5" fill="none"/><path d="M75 56l-9 -5v10z" fill="#1A1A1A"/><rect x="80" y="20" width="152" height="72" rx="8" fill="#FFF" stroke="#1A1A1A" stroke-width="1.3"/><text x="92" y="42">menthol ban</text><path d="M98 49v10" stroke="#C62828" stroke-width="2.4"/><path d="M98 65l-5 -8h10z" fill="#C62828"/><text x="110" y="61" fill="#C62828" font-weight="700">less</text><text x="140" y="61">menthol use</text><path transform="translate(90 68) scale(0.0625)" d="M116,72v88a48.05,48.05,0,0,1-48,48,8,8,0,0,1,0-16,32,32,0,0,0,32-32v-8H40a16,16,0,0,1-16-16V72A16,16,0,0,1,40,56h60A16,16,0,0,1,116,72ZM216,56H156a16,16,0,0,0-16,16v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,216,56Z" fill="#1A1A1A" fill-rule="evenodd"/><path d="M112 77L218 77" stroke="#1A1A1A" stroke-width="1.2" fill="none"/></svg><h3><span class="num">1</span>Read</h3><p>A language model writes down each finding and its sentence.</p></li>
-    <li><svg viewBox="0 0 236 112" role="img" aria-label="The finding is held against the paper and gets a check mark" font-size="13" fill="#1A1A1A"><rect x="0" y="20" width="152" height="72" rx="8" fill="#FFF" stroke="#1A1A1A" stroke-width="1.3"/><text x="12" y="42">menthol ban</text><path d="M18 49v10" stroke="#C62828" stroke-width="2.4"/><path d="M18 65l-5 -8h10z" fill="#C62828"/><text x="30" y="61" fill="#C62828" font-weight="700">less</text><text x="60" y="61">menthol use</text><path transform="translate(10 68) scale(0.0625)" d="M116,72v88a48.05,48.05,0,0,1-48,48,8,8,0,0,1,0-16,32,32,0,0,0,32-32v-8H40a16,16,0,0,1-16-16V72A16,16,0,0,1,40,56h60A16,16,0,0,1,116,72ZM216,56H156a16,16,0,0,0-16,16v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,216,56Z" fill="#1A1A1A" fill-rule="evenodd"/><path d="M32 77L138 77" stroke="#1A1A1A" stroke-width="1.2" fill="none"/><path d="M156 56L172 56" stroke="#1A1A1A" stroke-width="1.5" fill="none"/><path d="M181 56l-9 -5v10z" fill="#1A1A1A"/><path transform="translate(182 30) scale(0.2031)" d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/><circle cx="224" cy="34" r="11"/><path transform="translate(216.5 26.5) scale(0.0586)" d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z" fill="#FFF" fill-rule="evenodd"/></svg><h3><span class="num">2</span>Check</h3><p>A second pass checks it against the paper.</p></li>
-    <li><svg viewBox="0 0 236 112" role="img" aria-label="Squares, one per paper. Nearly all found less, one found both and one no difference, so the arrow gets a minus sign" font-size="13" fill="#1A1A1A"><rect x="0" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="13" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="26" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="39" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="52" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="65" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="78" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="91" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="104" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="117" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="0" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="13" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="26" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="39" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="52" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="65" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="78" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="91" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="104" y="41" width="10.5" height="10.5" fill="#C62828"/><path d="M114.5 41V51.5H104z" fill="#1F5FBF"/><rect x="117" y="41" width="10.5" height="10.5" fill="#9E9E9E"/><path d="M134 40L150 40" stroke="#1A1A1A" stroke-width="1.5" fill="none"/><path d="M159 40l-9 -5v10z" fill="#1A1A1A"/><circle cx="186" cy="40" r="18" fill="#C62828"/><path d="M177 40h18" stroke="#FFF" stroke-width="4"/><path d="M109 54v10M122 54v28" stroke="#1A1A1A" stroke-width="1.2"/><text x="0" y="76">papers</text><text x="114" y="76" text-anchor="end">both</text><text x="117" y="95">no difference</text><text x="186" y="76" text-anchor="middle">less</text></svg><h3><span class="num">3</span>Combine</h3><p>One paper, one vote. If papers disagree, the map says so.</p></li>
-    <li><svg viewBox="0 0 236 112" role="img" aria-label="Three boxes in a circle. Two solid arrows and one dashed arrow close a feedback loop" font-size="13" fill="#1A1A1A"><path d="M72 34C34 38 28 54 40 68" stroke="#C62828" stroke-width="4.5" fill="none"/><path d="M49 78l-15.500 -5.500 11.500 -9z" fill="#C62828"/><path d="M112 93C132 93 146 88 154 77" stroke="#1F5FBF" stroke-width="2.4" fill="none"/><path d="M159 68l1 12.500 -10.500 -5z" fill="#1F5FBF"/><path d="M178 38C174 26 162 20 149 19" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 4" fill="none"/><path d="M139 18l11.500 -4.500 -1 10.500z" fill="#1F5FBF"/><rect x="52" y="3" width="84" height="30" rx="7" fill="#FFF" stroke="#1A1A1A" stroke-width="2.2"/><text x="94.0" y="22.6" text-anchor="middle" font-weight='700'>restrictions</text><rect x="20" y="79" width="92" height="30" rx="7" fill="#FFF" stroke="#1A1A1A" stroke-width="1.3"/><text x="66.0" y="98.6" text-anchor="middle">menthol use</text><rect x="136" y="38" width="98" height="30" rx="7" fill="#FFF" stroke="#1A1A1A" stroke-width="1.3"/><text x="185.0" y="57.6" text-anchor="middle">youth tobacco</text><text x="13" y="58" fill="#C62828" font-weight="700" font-size="18">−</text><text x="156" y="96" fill="#1F5FBF" font-weight="700" font-size="17">+</text><text x="178" y="22" fill="#1F5FBF" font-weight="700" font-size="17">+</text></svg><h3><span class="num">4</span>Draw</h3><p>Findings join into one causal loop diagram.</p></li>
+    <li><svg viewBox="0 0 236 112" role="img" aria-label="A paper turns into one finding: higher cost sharing, less adherence, with its sentence" font-size="13" fill="#1A1A1A"><path transform="translate(-8 30) scale(0.2031)" d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/><path d="M48 56L66 56" stroke="#1A1A1A" stroke-width="1.5" fill="none"/><path d="M75 56l-9 -5v10z" fill="#1A1A1A"/><rect x="80" y="20" width="152" height="72" rx="8" fill="#FFF" stroke="#1A1A1A" stroke-width="1.3"/><text x="92" y="42">higher cost sharing</text><path d="M98 49v10" stroke="#C62828" stroke-width="2.4"/><path d="M98 65l-5 -8h10z" fill="#C62828"/><text x="110" y="61" fill="#C62828" font-weight="700">less</text><text x="140" y="61">adherence</text><path transform="translate(90 68) scale(0.0625)" d="M116,72v88a48.05,48.05,0,0,1-48,48,8,8,0,0,1,0-16,32,32,0,0,0,32-32v-8H40a16,16,0,0,1-16-16V72A16,16,0,0,1,40,56h60A16,16,0,0,1,116,72ZM216,56H156a16,16,0,0,0-16,16v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,216,56Z" fill="#1A1A1A" fill-rule="evenodd"/><path d="M112 77L218 77" stroke="#1A1A1A" stroke-width="1.2" fill="none"/></svg><h3><span class="num">1</span>Read</h3><p>A language model writes down each finding and its sentence.</p></li>
+    <li><svg viewBox="0 0 236 112" role="img" aria-label="The finding is held against the paper and gets a check mark" font-size="13" fill="#1A1A1A"><rect x="0" y="20" width="152" height="72" rx="8" fill="#FFF" stroke="#1A1A1A" stroke-width="1.3"/><text x="12" y="42">higher cost sharing</text><path d="M18 49v10" stroke="#C62828" stroke-width="2.4"/><path d="M18 65l-5 -8h10z" fill="#C62828"/><text x="30" y="61" fill="#C62828" font-weight="700">less</text><text x="60" y="61">adherence</text><path transform="translate(10 68) scale(0.0625)" d="M116,72v88a48.05,48.05,0,0,1-48,48,8,8,0,0,1,0-16,32,32,0,0,0,32-32v-8H40a16,16,0,0,1-16-16V72A16,16,0,0,1,40,56h60A16,16,0,0,1,116,72ZM216,56H156a16,16,0,0,0-16,16v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,216,56Z" fill="#1A1A1A" fill-rule="evenodd"/><path d="M32 77L138 77" stroke="#1A1A1A" stroke-width="1.2" fill="none"/><path d="M156 56L172 56" stroke="#1A1A1A" stroke-width="1.5" fill="none"/><path d="M181 56l-9 -5v10z" fill="#1A1A1A"/><path transform="translate(182 30) scale(0.2031)" d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/><circle cx="224" cy="34" r="11"/><path transform="translate(216.5 26.5) scale(0.0586)" d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z" fill="#FFF" fill-rule="evenodd"/></svg><h3><span class="num">2</span>Check</h3><p>A second pass checks it against the paper.</p></li>
+    <li><svg viewBox="0 0 236 112" role="img" aria-label="21 squares, one per paper. 17 found less, 1 found more and 3 no difference, so the arrow gets a minus sign" font-size="13" fill="#1A1A1A"><rect x="0" y="15" width="10.5" height="10.5" fill="#C62828"/><rect x="13" y="15" width="10.5" height="10.5" fill="#C62828"/><rect x="26" y="15" width="10.5" height="10.5" fill="#C62828"/><rect x="39" y="15" width="10.5" height="10.5" fill="#C62828"/><rect x="52" y="15" width="10.5" height="10.5" fill="#C62828"/><rect x="65" y="15" width="10.5" height="10.5" fill="#C62828"/><rect x="78" y="15" width="10.5" height="10.5" fill="#C62828"/><rect x="0" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="13" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="26" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="39" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="52" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="65" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="78" y="28" width="10.5" height="10.5" fill="#C62828"/><rect x="0" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="13" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="26" y="41" width="10.5" height="10.5" fill="#C62828"/><rect x="39" y="41" width="10.5" height="10.5" fill="#1F5FBF"/><rect x="52" y="41" width="10.5" height="10.5" fill="#9E9E9E"/><rect x="65" y="41" width="10.5" height="10.5" fill="#9E9E9E"/><rect x="78" y="41" width="10.5" height="10.5" fill="#9E9E9E"/><path d="M102 34L130 34" stroke="#1A1A1A" stroke-width="1.5" fill="none"/><path d="M139 34l-9 -5v10z"/><circle cx="168" cy="34" r="18" fill="#C62828"/><path d="M159 34h18" stroke="#FFF" stroke-width="4"/><text x="168" y="70" text-anchor="middle">less</text><text x="0" y="72" fill="#C62828">17 less</text><text x="0" y="89" fill="#1F5FBF">1 more</text><text x="0" y="106">3 no difference</text></svg><h3><span class="num">3</span>Combine</h3><p>One paper, one vote. If papers disagree, the map says so.</p></li>
+    <li><svg viewBox="0 0 236 112" role="img" aria-label="Four boxes in a circle. Two solid arrows and two dashed arrows close a feedback loop" font-size="13" fill="#1A1A1A"><path d="M28 70C30 86 42 95 56 97" stroke="#C62828" stroke-width="4" fill="none"/><path d="M69 98l-14 6.500 1 -14z" fill="#C62828"/><path d="M166 98C182 97 192 91 196 82" stroke="#C62828" stroke-width="4" fill="none"/><path d="M200 70l2.500 15 -13 -5z" fill="#C62828"/><path d="M200 42C198 28 188 19 177 16" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 4" fill="none"/><path d="M168 14l11.500 -2.500 -3 10z" fill="#1F5FBF"/><path d="M58 15C42 17 34 24 31 33" stroke="#1F5FBF" stroke-width="2" stroke-dasharray="5 4" fill="none"/><path d="M29 42l-2.500 -11.500 10 2.500z" fill="#1F5FBF"/><rect x="58" y="1" width="108" height="27" rx="7" fill="#FFF" stroke="#1A1A1A" stroke-width="1.3"/><text x="112.0" y="19" text-anchor="middle">pharmacy costs</text><rect x="0" y="42" width="80" height="27" rx="7" fill="#FFF" stroke="#1A1A1A" stroke-width="1.3"/><text x="40.0" y="60" text-anchor="middle">assistance</text><rect x="155" y="42" width="79" height="27" rx="7" fill="#FFF" stroke="#1A1A1A" stroke-width="2.2"/><text x="194.5" y="60" text-anchor="middle" font-weight='700'>adherence</text><rect x="72" y="84" width="92" height="27" rx="7" fill="#FFF" stroke="#1A1A1A" stroke-width="2.2"/><text x="118.0" y="102" text-anchor="middle" font-weight='700'>cost sharing</text><text x="24" y="98" fill="#C62828" font-weight="700" font-size="18">−</text><text x="203" y="99" fill="#C62828" font-weight="700" font-size="18">−</text><text x="203" y="24" fill="#1F5FBF" font-weight="700" font-size="17">+</text><text x="22" y="24" fill="#1F5FBF" font-weight="700" font-size="17">+</text></svg><h3><span class="num">4</span>Draw</h3><p>Findings join into one causal loop diagram.</p></li>
   </ol>
   <details class="more" id="method"><summary>The full method</summary><div class="in">
   <figure class="wf">
@@ -289,7 +315,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
   <h3>Reading one finding</h3>
   <p>One step: does the model in my tool read the direction of a finding right? A pair is a cause and its effect, and the passage is the excerpt that the finding rests on.</p>
   <ul class="plain">
-    <li>Passage given: the same task as the human coders, on the coded findings of the menthol and flavored tobacco review (test data).</li>
+    <li>Passage given: the same task as the human coders, on the coded findings of the menthol and flavored tobacco review (test data). Another model, Jev: 86.7%.</li>
     <li>Only the paper given: the pair and its paper, without the passage. The same 780 links for every model, from the same review (test data).</li>
     <li>Hard cases: the same 25 hard pairs for everyone, without the passage. The evidence must be found in the paper. With so few pairs, the result is rough, and 7 of them were also used while building. The coders had 20 to 25 minutes a pair. Counted in their favor, they were right when any sentence they noted pointed the right way (16 of 30). The model was right in 25 of 30. The earlier pipeline is Jev, then Claude.</li>
     <li>Clinical trials: accuracy on the <a href="http://evidence-inference.ebm-nlp.com/">Evidence Inference 2.0</a> test set. The doctors were checked by a third doctor (<a href="https://arxiv.org/abs/2005.04177">DeYoung et al. 2020</a>).</li>
@@ -306,7 +332,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
   <p>Newest version, three runs each, development data.</p>
   </div></details>
 
-  <h2 id="maps">Open a map and click an arrow</h2>
+  <h2 id="maps">Four maps to open</h2>
   <div class="maps">
     <a class="card" href="maps/specialty-medicines.html"><img class="prev" src="fig/preview_medicines.jpg" width="1200" height="900" alt="Preview of the specialty medicines map: medication adherence in the middle, with thick arrows from cost sharing, insurance rules, support programs and side effects" loading="lazy"><div class="t">What keeps patients from starting and staying on specialty medicines?</div><div class="n">298 papers, 2,967 arrows</div></a>
     <a class="card" href="maps/tobacco.html"><img class="prev" src="fig/preview_tobacco.jpg" width="1200" height="900" alt="Preview of the tobacco map: the big picture, with dashed arrows for untested links" loading="lazy"><div class="t">What happens when flavored tobacco is restricted?</div><div class="n">137 papers, 929 arrows</div></a>
@@ -340,9 +366,9 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
   <h2 id="limits" data-opens="all-limits">Read the papers before you rely on an arrow</h2>
   <div class="lim">
     <div><b>Not proof</b><p>Arrows show what studies reported. Thicker means more papers, not a larger effect.</p></div>
-    <div><b>282 of 511</b><p>arrows held when Claude read them against the papers. Only those are in the pictures.</p></div>
-    <div><b>30 of 96</b><p>main findings were on its first map of a topic it had never seen.</p></div>
-    <div><b>About 1 in 5</b><p>dashed arrows is one an expert would not draw, by an AI check.</p></div>
+    <div><b>282 of 511</b><p>solid arrows held when Claude read them against the papers. The others are not in the pictures.</p></div>
+    <div><b>30 of 96</b><p>main findings were on the map the first time it drew a new topic.</p></div>
+    <div><b>About 1 in 5</b><p>dashed arrows would not be drawn by an expert, according to an AI check.</p></div>
   </div>
   <details class="more" id="all-limits"><summary>All limits</summary><div class="in">
   <ul>
@@ -369,7 +395,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 
   const CH = [
-    { id: "c1", title: "Passage given", sub: "Tobacco review",
+    { id: "c1", title: "Tobacco review", sub: "Passage given",
       rows: [["Model in my tool", 94.4, "ours"], ["Human coders", 87.9, "human"], ["Other model: Jev", 86.7, ""]] },
     { id: "c2", title: "Only the paper given", sub: "Tobacco review, 780 links",
       rows: [["Model in my tool", 85.8, "ours"], ["Other model: Jev", 80.1, ""], ["Other model: <a href=\"https://arxiv.org/abs/2610.07019\">Li 2026</a>", 76.5, ""]] },
