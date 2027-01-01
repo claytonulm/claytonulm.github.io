@@ -133,12 +133,12 @@ ul.plain { padding-left: 1.1rem; margin: .4rem 0; }
 :is(a, button, summary, input):focus-visible { outline: 3px solid var(--pos); outline-offset: 2px; border-radius: 3px; }
 :root { --pos: #1F5FBF; --neg: #C62828; }
 .skip { position: absolute; left: -9999px; } .skip:focus { left: 12px; top: 8px; z-index: 5; background: #FFF; padding: .5rem .8rem; border: 2px solid var(--ink); }
-.hero { display: grid; grid-template-columns: 27rem minmax(0, 1fr); grid-template-areas: "h h" "lede lede" "read read" "say pic" "with pic" "proof pic"; grid-template-rows: auto auto auto auto auto 1fr; column-gap: 2.4rem; padding-top: .8rem; }
+.hero { display: grid; grid-template-columns: 27rem minmax(0, 1fr); grid-template-areas: "h h" "lede lede" "read read" "mess pic" "say pic" "with pic" "proof pic"; grid-template-rows: auto auto auto auto auto auto 1fr; column-gap: 2.4rem; padding-top: .8rem; }
 .hero h1 { grid-area: h; } .hero .lede { grid-area: lede; margin-bottom: .55rem; } .hero h1 { margin-bottom: .35rem; } .hero .read { grid-area: read; margin-bottom: .8rem; } .hero .with { grid-area: with; }
 .dots { display: block; width: 100%; height: auto; } .key { margin: .5rem 0 0; font-size: .95rem; line-height: 1.45; display: flex; flex-wrap: wrap; gap: .1rem 1.4rem; } .key i { display: inline-block; width: .65rem; height: .65rem; border-radius: 50%; margin-right: .4rem; } .pic .key { font-size: .88rem; margin-top: .3rem; }
 .proof p { margin: 0 0 .7rem; line-height: 1.5; } .proof b { display: block; font-size: 1.3rem; line-height: 1.3; }
 .map { position: relative; } .map > a { display: block; } .hit { position: absolute; border-radius: 8px; } .hit:hover { box-shadow: 0 0 0 2px var(--ink); } .narrow { display: none !important; }
-.hero .say1 { grid-area: say; } .hero .proof { grid-area: proof; } .hero .pic { grid-area: pic; margin: 0; }
+.hero .mess { grid-area: mess; margin: 0 0 .9rem; } .mess img { display: block; width: 100%; height: auto; } .mess p, .hero .flow { margin: 0 0 .35rem; font-size: .95rem; line-height: 1.4; } .hero .say1 { grid-area: say; } .hero .proof { grid-area: proof; } .hero .pic { grid-area: pic; margin: 0; }
 .who { margin: 0; font-size: .88rem; } .who .mark { font-size: 1rem; margin-right: .5rem; } .top nav a { color: var(--ink); } .top nav a:hover { text-decoration: underline; }
 .pic .ti { font-weight: 700; font-size: 1.05rem; line-height: 1.35; margin: 0 0 .5rem; }
 h1 { font-size: 2.05rem; line-height: 1.15; letter-spacing: -.01em; margin: 0 0 .9rem; }
@@ -189,8 +189,8 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
 .maps .card:hover .t, .cards .card:hover .t { text-decoration: underline; text-underline-offset: 3px; }
 #viewer:empty { display: none; } #viewer { scroll-margin-top: 1rem; }
 @media (max-width: 1000px) {
-  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "h" "lede" "say" "read" "pic" "with" "proof"; grid-template-rows: none; padding-top: 1.4rem; } .hero .read { margin: 1.2rem 0 0; }
-  .hero .pic { margin-top: 1.4rem; } h1 { max-width: 20em; } .proof { max-width: 34rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "h" "lede" "say" "read" "mess" "pic" "with" "proof"; grid-template-rows: none; padding-top: 1.4rem; } .hero .read { margin: 1.2rem 0 0; }
+  .hero .mess { margin: 1.4rem 0 0; } .mess a { display: block; max-width: 34rem; } .flow .right { transform: rotate(90deg); } .hero .pic { margin-top: 1.4rem; } h1 { max-width: 20em; } .proof { max-width: 34rem; }
   .four, .quad, .lim { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 640px) {
@@ -224,15 +224,19 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
     <p class="lede">It shows what keeps patients from specialty medicines, and what helps. <span class="sol">Every solid arrow opens its papers.</span></p>
     <div class="read">
       <picture><source media="(max-width: 640px)" srcset="fig/papers_dots_phone.svg" width="340" height="193"><img class="dots" src="fig/papers_dots.svg" width="1040" height="91" alt="1,338 dots, one for every full-text paper. 917 are black: they had findings on the topic and are in the map. The other 421 are gray."></picture>
-      <p class="key"><span><b>Every dot is a full-text paper.</b></span> <span><i style="background:#1A1A1A"></i>917 had findings on this topic: they made the map</span> <span><i style="background:#C4C4C4"></i>421 did not</span></p>
+      <p class="key"><span><b>Every dot is a full-text paper.</b></span> <span><i style="background:#1A1A1A"></i>917 had findings on this topic, 36,246 in all: they made the map</span> <span><i style="background:#C4C4C4"></i>421 did not</span></p>
     </div>
+    <figure class="mess">
+      <p><b>The full map: 11,609 arrows.</b> Nobody can read that.</p>
+      <a href="maps/specialty-medicines.html#map-all"><img src="fig/tangle_medicines.jpg" width="1380" height="873" alt="A tangle of 11,609 thin blue and red arrows between 4,380 dots: the full map of the 917 papers, drawn at once."></a>
+    </figure>
     <div class="say1">
       <p class="use">For evidence and access work: see which barriers many papers support, and check the sentences behind them.</p>
       <a class="go" href="maps/specialty-medicines.html">Open this map</a>
     </div>
     <p class="with">In my research at UNC I make causal loop diagrams and meta-analyses. I built this tool with Claude, an AI coding assistant.</p>
     <figure class="pic">
-      <p class="flow"><svg viewBox="0 0 24 30" width="19" height="24" aria-hidden="true"><path d="M12 0V20" stroke="#1A1A1A" stroke-width="2"/><path d="M12 29L5.500 17.500h13z" fill="#1A1A1A"/></svg><span><b>36,246 findings</b>, one map. Here is a part of it.</span></p>
+      <p class="flow"><svg class="right" viewBox="0 0 30 24" width="28" height="22" aria-hidden="true"><path d="M0 12H20" stroke="#1A1A1A" stroke-width="2.4"/><path d="M29 12L17.500 5v14z" fill="#1A1A1A"/></svg><span><b>So the tool draws small maps that people can read.</b> Here is one.</span></p>
       <p class="ti">Patients who paid more were less likely to take their medicine</p>
       <p class="votes"><svg viewBox="0 0 218 10" width="153" height="7" role="img" aria-label="17 dots, one for every paper behind arrow 1: 14 red, 3 gray"><circle cx="5" cy="5" r="5" fill="#C62828"/><circle cx="18" cy="5" r="5" fill="#C62828"/><circle cx="31" cy="5" r="5" fill="#C62828"/><circle cx="44" cy="5" r="5" fill="#C62828"/><circle cx="57" cy="5" r="5" fill="#C62828"/><circle cx="70" cy="5" r="5" fill="#C62828"/><circle cx="83" cy="5" r="5" fill="#C62828"/><circle cx="96" cy="5" r="5" fill="#C62828"/><circle cx="109" cy="5" r="5" fill="#C62828"/><circle cx="122" cy="5" r="5" fill="#C62828"/><circle cx="135" cy="5" r="5" fill="#C62828"/><circle cx="148" cy="5" r="5" fill="#C62828"/><circle cx="161" cy="5" r="5" fill="#C62828"/><circle cx="174" cy="5" r="5" fill="#C62828"/><circle cx="187" cy="5" r="5" fill="#C4C4C4"/><circle cx="200" cy="5" r="5" fill="#C4C4C4"/><circle cx="213" cy="5" r="5" fill="#C4C4C4"/></svg><span><b>14 of 17 papers</b> found <span class="neg">less</span>, 3 no difference</span></p>
       <div class="map"><a href="maps/specialty-medicines.html#map-35571502"><picture><source media="(max-width: 640px)" srcset="fig/hero_medicines_phone.svg" width="355" height="504"><img src="fig/hero_medicines.svg" width="841" height="449" alt="Part of the finished map of access to specialty medicines. More patient cost sharing leads to less medication adherence, a thick red arrow with 14 of 17 papers. Financial assistance programs lead to less patient cost sharing and to more medication adherence. Loops run over the use of specialty medicines, access and costs; dashed arrows are guesses."></picture></a><a class="hit wide" href="maps/specialty-medicines.html#arrow-1" aria-label="Arrow 1: patient cost sharing, less medication adherence. Open its papers" style="left:49.7%;top:16%;width:37.1%;height:16%"></a><a class="hit narrow" href="maps/specialty-medicines.html#arrow-1" aria-label="Arrow 1: patient cost sharing, less medication adherence. Open its papers" style="left:65%;top:56.3%;width:20.3%;height:31.3%"></a></div>
