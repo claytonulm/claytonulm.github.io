@@ -282,7 +282,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
     <h3 class="h2nd">Its directions mostly match people’s</h3>
     <div class="stat s2nd"><div class="v">90 to 93%</div><div class="t2"><i style="width:93%"></i><i style="width:90%"></i></div><div class="l">same direction as the coders, missed findings not counted</div></div>
   </div>
-  <p>Newest version, on development data, which I used while building the tool. The maps below are older.</p>
+  <p>Newest version, on development data, which I used while building the tool. Most maps below are older.</p>
   <details class="more" id="test"><summary>How I test it: bar set before scoring, blind checks, test and development data</summary><div class="in">
   <ul class="plain">
     <li>I compare the tool with human coders and with doctors (<a href="https://arxiv.org/abs/2005.04177">DeYoung et al. 2020</a>) on the same tasks.</li>
@@ -313,14 +313,15 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
 
   <h2 id="maps">Open a map and click an arrow</h2>
   <div class="maps">
+    <a class="card" href="maps/specialty-medicines.html"><img class="prev" src="fig/preview_medicines.jpg" width="1200" height="900" alt="Preview of the specialty medicines map: insurance rules in the middle, with arrows to starting, staying on and paying for treatment, and dashed arrows for untested links" loading="lazy"><div class="t">What keeps patients from starting and staying on specialty medicines?</div><div class="n">62 papers, 622 arrows</div></a>
     <a class="card" href="maps/tobacco.html"><img class="prev" src="fig/preview_tobacco.jpg" width="1200" height="900" alt="Preview of the tobacco map: the big picture, with dashed arrows for untested links" loading="lazy"><div class="t">What happens when flavored tobacco is restricted?</div><div class="n">137 papers, 878 arrows</div></a>
-    <button class="card" data-map="glp1pro"><img class="prev" src="fig/preview_glp1pro_food.svg" width="1518" height="894" alt="Preview of the GLP-1 health behaviors map: part of its diagram of appetite, food cravings and body weight" loading="lazy"><div class="t">GLP-1 drugs, health behaviors and patient-reported outcomes</div><div class="n">85 papers, earlier version of the tool</div></button>
     <a class="card" href="maps/food-labels.html"><img class="prev" src="fig/preview_food_labels.jpg" width="1200" height="900" alt="Preview of the food labels map: the big picture, with dashed arrows for untested links" loading="lazy"><div class="t">What do nutrition labels and food warnings change?</div><div class="n">66 papers, 935 arrows</div></a>
     <a class="card" href="maps/seagrass.html"><img class="prev" src="fig/preview_seagrass.jpg" width="1200" height="900" alt="Preview of the seagrass map: the big picture, with dashed arrows for untested links" loading="lazy"><div class="t">Seagrass meadows: what makes them shrink and what helps them recover</div><div class="n">59 papers, 715 arrows</div></a>
   </div>
   <div class="folds">
   <details class="more" id="papers"><summary>Where the papers come from</summary><div class="in">
   <ul class="plain">
+    <li>Specialty medicines: 62 papers with findings on the topic, out of 80 drawn at random from the 783 that a PubMed search found. 622 arrows from about 1,300 findings. Claude read the 52 solid arrows that its pictures drew against the papers: 39 held, and 13 were taken out. The map names them.</li>
     <li>Tobacco: 137 papers from the included studies of a published review. 878 arrows from about 2,200 findings.</li>
     <li>Food labels: 66 papers with findings on the topic, out of 80 open-access papers drawn at random from a PubMed search. 935 arrows from about 1,700 findings.</li>
     <li>Seagrass: 59 papers with findings on the topic, out of 80 open-access papers drawn at random from a PubMed search. 715 arrows from about 1,500 findings.</li>
@@ -330,6 +331,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
   <details class="more" id="earlier"><summary>Earlier maps: menthol, GLP-1 and organ aging</summary><div class="in">
   <p>The earlier maps open below on this page. Click an arrow for its papers and every finding behind it, a box for its variables, or Walk through to go one arrow at a time.</p>
   <div class="cards small">
+    <button class="card" data-map="glp1pro"><img class="prev" src="fig/preview_glp1pro_food.svg" width="1518" height="894" alt="Preview of the GLP-1 health behaviors map: part of its diagram of appetite, food cravings and body weight" loading="lazy"><div class="t">GLP-1 drugs, health behaviors and patient-reported outcomes</div><div class="n">85 papers, earlier version of the tool</div></button>
     <button class="card" data-map="menthol"><img class="prev" src="fig/preview_menthol.svg" alt="Preview of the menthol and flavored tobacco map: its first subsystem diagram" loading="lazy"><div class="t">Menthol and flavored tobacco restrictions</div><div class="d">137 papers from a published review team’s included studies.</div></button>
     <button class="card" data-map="glp1"><img class="prev" src="fig/preview_glp1.svg" alt="Preview of the GLP-1 organ aging map: its first subsystem diagram" loading="lazy"><div class="t">GLP-1 drugs, organ aging and regulation</div><div class="d">150 open-access papers sampled from PubMed and screened by AI reviewers.</div></button>
   </div>
@@ -353,7 +355,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
     <li>The names of the boxes alone can mislead. On random findings, Claude called them right for about half on the maps shown here and for 7 in 10 on the newest version. Open an arrow first.</li>
     <li>New topics are harder. On the first one it had never seen, 30 of 96 main findings stood on the first map.</li>
     <li>Dashed arrows are the model’s guesses, and no paper in the set tested them. By an AI check, an expert would not draw about one in five of them.</li>
-    <li>The three new maps on this page are the December 30 version. Maps made with the newest version will follow.</li>
+    <li>The maps on tobacco, food labels and seagrass are the December 30 version. The one on specialty medicines is the newest.</li>
     <li>The excerpts are short, and some arrows have none: the paper is not open access, or the sentence was not found again. Read the papers before you rely on an arrow.</li>
   </ul>
   </div></details>
