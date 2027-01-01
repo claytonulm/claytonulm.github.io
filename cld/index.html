@@ -209,7 +209,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
     <div class="proof">
       <table class="two">
         <tr><td></td><th scope="col">Tobacco review</th><th scope="col">Clinical trials</th></tr>
-        <tr><th scope="row">One finding’s direction read right</th><td><b>94.4%</b>human coders 87.9%<br>without passage 85.8%</td><td><b>95.2%</b>doctors 90.0%</td></tr>
+        <tr><th scope="row">One finding’s direction read right</th><td><b>94.4%</b>human coders 87.9%<br>without passage 85.8%</td><td><b>93.0%</b>doctors 90.0%</td></tr>
         <tr><th scope="row">Hand-coded findings on a finished map</th><td><b>48 to 51%</b></td><td><b>70 to 71%</b></td></tr>
       </table>
       <p class="fine">Map scores: newest version, on data I built it with. <a href="#limits">Limits</a></p>
@@ -291,11 +291,11 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
   <ul class="plain">
     <li>Passage given: the same task as the human coders, on the coded findings of the menthol and flavored tobacco review (test data).</li>
     <li>Only the paper given: the pair and its paper, without the passage. The same 780 links for every model, from the same review (test data).</li>
-    <li>Hard cases: the same 25 hard pairs for everyone, without the passage. The evidence must be found in the paper. With so few pairs, the result is rough. The earlier pipeline is Jev, then Claude.</li>
+    <li>Hard cases: the same 25 hard pairs for everyone, without the passage. The evidence must be found in the paper. With so few pairs, the result is rough, and 7 of them were also used while building. The coders had 20 to 25 minutes a pair. Counted in their favor, they were right when any sentence they noted pointed the right way (16 of 30). The model was right in 25 of 30. The earlier pipeline is Jev, then Claude.</li>
     <li>Clinical trials: accuracy on the <a href="http://evidence-inference.ebm-nlp.com/">Evidence Inference 2.0</a> test set. The doctors were checked by a third doctor (<a href="https://arxiv.org/abs/2005.04177">DeYoung et al. 2020</a>).</li>
-    <li>Human coders: their average. <a href="https://arxiv.org/abs/2610.07019">Li 2026</a>: the released model.</li>
+    <li>Human coders with the passage: the average of two coders (89.6% and 86.2%) on 300 links, weighted to stand for all 1,114. The model was tested on 780 links, so the links are not all the same. <a href="https://arxiv.org/abs/2610.07019">Li 2026</a>: the released model.</li>
   </ul>
-  <p>I also tested the same review with less help. Given the pair and all 140 papers at once, the model gets 78.7% of the directions right (development data, which I used while building the tool). Given the paper only, it finds 76.4% of the coders’ links with the right direction (test data).</p>
+  <p>I also tested the same review with less help. Given the pair and all 140 papers at once, the model gets 78.7% of the directions right (development data, which I used while building the tool). Given the paper only, an early version of the tool found 75% of the coders’ links, and 66% with the right direction too (819 links in 101 test papers).</p>
   <h3>The finished map</h3>
   <p>For each finding that people coded by hand, I check whether the map shows it between the right boxes and in the right direction. If not, it counts as a miss.</p>
   <ul class="plain">
@@ -373,10 +373,10 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
       rows: [["Model in my tool", 94.4, "ours"], ["Human coders", 87.9, "human"], ["Other model: Jev", 86.7, ""]] },
     { id: "c2", title: "Only the paper given", sub: "Tobacco review, 780 links",
       rows: [["Model in my tool", 85.8, "ours"], ["Other model: Jev", 80.1, ""], ["Other model: <a href=\"https://arxiv.org/abs/2610.07019\">Li 2026</a>", 76.5, ""]] },
-    { id: "c2b", int: true, title: "Hard cases", sub: "Only the paper given, just 25 pairs",
-      rows: [["Model in my tool", 83, "ours"], ["Human coders", 40, "human"], ["Earlier pipeline", 70, ""]] },
+    { id: "c2b", int: true, title: "Hard cases", sub: "Only the paper given, just 25 pairs, 30 checks",
+      rows: [["Model in my tool", 83, "ours"], ["Human coders", 53, "human"], ["Earlier pipeline", 70, ""]] },
     { id: "c3", title: "Clinical trials", sub: "<a href=\"http://evidence-inference.ebm-nlp.com/\">Evidence Inference 2.0</a> test set",
-      rows: [["Model in my tool", 95.2, "ours"], ["<a href=\"https://arxiv.org/abs/2005.04177\">Doctors, 2020 paper</a>", 90.0, "human"], ["Other model: <a href=\"https://arxiv.org/abs/2610.07019\">Li 2026</a>", 92.7, ""]] }
+      rows: [["Model in my tool", 93.0, "ours"], ["<a href=\"https://arxiv.org/abs/2005.04177\">Doctors, 2020 paper</a>", 90.0, "human"], ["Other model: <a href=\"https://arxiv.org/abs/2610.07019\">Li 2026</a>", 92.7, ""]] }
   ];
   CH.forEach((c) => { const box = document.getElementById(c.id); if (!box) return;
     box.appendChild(el("h3", null, c.title)); const sb = el("div", "sub"); sb.innerHTML = c.sub; box.appendChild(sb);
