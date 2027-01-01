@@ -246,7 +246,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
   </ol>
   <p>The result is a small knowledge graph: the boxes are the nodes, the arrows are the links, and every solid arrow keeps its direction, its papers and what exactly they measured.</p>
   </div></details>
-  <details class="more" id="compute"><summary>80 papers: about 5 hours on one GPU, no paid AI service</summary><div class="in">
+  <details class="more" id="compute"><summary>80 papers: about 5.5 hours on one GPU, no paid AI service</summary><div class="in">
   <p class="soft small">One NVIDIA RTX PRO 6000 GPU (96 GB) on UNC’s Longleaf cluster, running Gemma 4 31B (open weights). Running the tool needs no paid AI service.</p>
   <table class="ctab">
     <tr><th>Job</th><th>Time</th></tr>
@@ -277,13 +277,13 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
     <h3 class="h2nd">Its directions mostly match people’s</h3>
     <div class="stat s2nd"><div class="v">90 to 93%</div><div class="t2"><i style="width:93%"></i><i style="width:90%"></i></div><div class="l">same direction as the coders, missed findings not counted</div></div>
   </div>
-  <p>Newest version, on development data, which I used while building the tool. Most maps below are older.</p>
+  <p>Newest version, on development data, which I used while building the tool. The four maps below come from this version, the earlier maps are older.</p>
   <details class="more" id="test"><summary>How I test it: bar set before scoring, blind checks, test and development data</summary><div class="in">
   <ul class="plain">
     <li>I compare the tool with human coders and with doctors (<a href="https://arxiv.org/abs/2005.04177">DeYoung et al. 2020</a>) on the same tasks.</li>
     <li>For the finished map, my yardstick is the findings that people coded by hand from the same papers.</li>
     <li>Claude checks random findings without knowing which version of the map they come from. Claude also helped build the tool, so this is no independent check.</li>
-    <li>I write down what a change must reach before I score it, on more than one topic. If it misses, it stays out until a repaired version passes a new test.</li>
+    <li>The rule for a change is written down before its score is seen, on more than one topic. If it misses, it stays out until a repaired version passes a new test.</li>
   </ul>
 
   <h3>Reading one finding</h3>
