@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 1642" width="486" height="1642" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How papers become a map</title>
+<desc id="d">How papers become a map. At the top, the largest run so far, on access to medicines: 2,042 papers found, 1,338 full texts fetched, 922 on the topic and read by the AI, 36,246 findings. Below, one made-up sentence becomes an arrow. 1, find papers; those not on the topic are left out. 2, an AI reads &quot;Sales rose with each rainy day&quot; and writes: more rainy days, more sales. It checks each finding against the paper, and one that fails ends there. 3, clear names: sales becomes umbrellas sold. 4, sort into boxes: the box weather is too vague and the finding is refused. Under the box rainfall it is asked twice and passes. 5, one paper, one vote: 7 of 8 papers say more, so the arrow gets a plus; 3 against 2 is marked as disagree. Extra check by Claude, on four maps: an arrow that fails is not drawn. 6, draw the map: rainfall leads to more umbrellas sold, and wind speed to fewer umbrellas owned. More umbrellas sold leads to more owned, and a dashed arrow, the model&#x27;s guess, leads from there to fewer sold. A click on an arrow opens the papers behind it.</desc>
+<rect width="486" height="1642" fill="#FFFFFF"/>
+<rect x="0" y="0" width="486" height="1642" rx="0" fill="#FFFFFF"/>
+<text x="20" y="42" font-size="30" fill="#1A1A1A" font-weight="bold">How papers become a map</text>
+<text x="20" y="85.6" font-size="16" fill="#1A1A1A" font-weight="bold">Largest run so far:</text>
+<text x="170" y="85.6" font-size="16" fill="#1A1A1A">access to medicines</text>
+<text x="20" y="135.2" font-size="32" fill="#1A1A1A" font-weight="bold">2,042</text>
+<text x="109.07" y="120.6" font-size="16" fill="#1A1A1A">papers</text>
+<text x="109.07" y="139.6" font-size="16" fill="#1A1A1A">found</text>
+<text x="250" y="135.2" font-size="32" fill="#1A1A1A" font-weight="bold">1,338</text>
+<text x="339.07" y="120.6" font-size="16" fill="#1A1A1A">full texts</text>
+<text x="339.07" y="139.6" font-size="16" fill="#1A1A1A">fetched</text>
+<text x="20" y="189.2" font-size="32" fill="#1A1A1A" font-weight="bold">922</text>
+<text x="82.38499999999999" y="174.6" font-size="16" fill="#1A1A1A">on the topic,</text>
+<text x="82.38499999999999" y="193.6" font-size="16" fill="#1A1A1A">read by the AI</text>
+<text x="250" y="189.2" font-size="32" fill="#1A1A1A" font-weight="bold">36,246</text>
+<text x="356.865" y="186.6" font-size="16" fill="#1A1A1A">findings</text>
+<line x1="20" y1="212" x2="466" y2="212" stroke="#1A1A1A" stroke-width="1" stroke-linecap="round"/>
+<text x="20" y="247.0" font-size="20" fill="#1A1A1A" font-weight="bold">One sentence becomes an arrow</text>
+<text x="20" y="269.6" font-size="16" fill="#1A1A1A">made-up example</text>
+<circle cx="32" cy="302" r="12" fill="#1A1A1A"/>
+<text x="32" y="307.03999999999996" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1</text>
+<text x="50" y="307.6" font-size="16" fill="#1A1A1A" font-weight="bold">Find papers</text>
+<g transform="translate(14.40,324.92) scale(0.19)"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<g transform="translate(64.40,324.92) scale(0.19)"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<g transform="translate(114.40,324.92) scale(0.19)"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<g transform="translate(164.40,324.92) scale(0.19)"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<circle cx="105" cy="332" r="9" fill="#1A1A1A"/>
+<g transform="translate(98.14,325.14) scale(0.05357142857142857)"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z" fill="#FFFFFF" fill-rule="evenodd"/></g>
+<text x="89" y="392.6" font-size="16" fill="#1A1A1A" text-anchor="middle">not on topic</text>
+<line x1="212" y1="347" x2="233.0" y2="347.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="242.00,347.00 233.00,341.42 233.00,352.58" fill="#1A1A1A"/>
+<polyline points="422.00,302.00 246.00,302.00 246.00,632.00 446.00,632.00 446.00,326.00 422.00,302.00 422.00,326.00 446.00,326.00" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="266" y1="336" x2="406" y2="336" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="350" x2="426" y2="350" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="364" x2="426" y2="364" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="378" x2="386" y2="378" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="406" x2="426" y2="406" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="420" x2="426" y2="420" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="434" x2="356" y2="434" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<rect x="256" y="448" width="180" height="60" rx="6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+<text x="266" y="472.95" font-size="17" fill="#1A1A1A" font-weight="bold">“Sales rose with</text>
+<text x="266" y="494.95" font-size="17" fill="#1A1A1A" font-weight="bold">each rainy day.”</text>
+<line x1="266" y1="532" x2="426" y2="532" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="546" x2="426" y2="546" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="560" x2="396" y2="560" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="588" x2="426" y2="588" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="602" x2="426" y2="602" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="266" y1="616" x2="336" y2="616" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<circle cx="62" cy="676" r="12" fill="#1A1A1A"/>
+<text x="62" y="681.04" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">2</text>
+<text x="80" y="681.6" font-size="16" fill="#1A1A1A" font-weight="bold">AI reads and checks</text>
+<g transform="translate(64.68,740.12) scale(0.18)"><path d="M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48Zm16,144a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V80A16,16,0,0,1,56,64H200a16,16,0,0,1,16,16Zm-52-56H92a28,28,0,0,0,0,56h72a28,28,0,0,0,0-56Zm-24,16v24H116V152ZM80,164a12,12,0,0,1,12-12h8v24H92A12,12,0,0,1,80,164Zm84,12h-8V152h8a12,12,0,0,1,0,24ZM72,108a12,12,0,1,1,12,12A12,12,0,0,1,72,108Zm88,0a12,12,0,1,1,12,12A12,12,0,0,1,160,108Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<line x1="112" y1="762" x2="137.0" y2="762.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="146.00,762.00 137.00,756.42 137.00,767.58" fill="#1A1A1A"/>
+<line x1="88" y1="741" x2="88" y2="716" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="88" y1="716" x2="137.0" y2="716.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="146.00,716.00 137.00,710.42 137.00,721.58" fill="#1A1A1A"/>
+<rect x="150.0" y="706.0" width="120" height="20" rx="10.0" fill="#E0E0E0" stroke="#1A1A1A" stroke-width="1.3"/>
+<rect x="342.0" y="706.0" width="132" height="20" rx="10.0" fill="#E0E0E0" stroke="#1A1A1A" stroke-width="1.3"/>
+<line x1="274" y1="716" x2="327.0" y2="716.0" stroke="#C62828" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="338.00,716.00 327.00,709.18 327.00,722.82" fill="#C62828"/>
+<circle cx="300.5" cy="716" r="10" fill="#C62828"/>
+<line x1="295.29999999999995" y1="716" x2="305.70000000000005" y2="716" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<circle cx="474" cy="716" r="10" fill="#1A1A1A"/>
+<g transform="translate(466.38,708.38) scale(0.05952380952380952)"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z" fill="#FFFFFF" fill-rule="evenodd"/></g>
+<rect x="150.0" y="745.0" width="120" height="34" rx="17.0" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+<text x="210" y="767.6" font-size="16" fill="#1A1A1A" text-anchor="middle">rainy days</text>
+<rect x="342.0" y="745.0" width="132" height="34" rx="17.0" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+<text x="408" y="767.6" font-size="16" fill="#1A1A1A" text-anchor="middle">sales</text>
+<line x1="274" y1="762" x2="327.0" y2="762.0" stroke="#1F5FBF" stroke-width="3" stroke-linecap="round"/>
+<polygon points="338.00,762.00 327.00,755.18 327.00,768.82" fill="#1F5FBF"/>
+<circle cx="300.5" cy="762" r="10" fill="#1F5FBF"/>
+<line x1="295.29999999999995" y1="762" x2="305.70000000000005" y2="762" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.5" y1="756.8" x2="300.5" y2="767.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<circle cx="474" cy="762" r="10" fill="#1A1A1A"/>
+<g transform="translate(466.45,754.48) scale(0.05609756097560976)"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z" fill="#FFFFFF" fill-rule="evenodd"/></g>
+<line x1="210" y1="782" x2="210.0" y2="803.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="210.00,812.00 215.58,803.00 204.42,803.00" fill="#1A1A1A"/>
+<line x1="408" y1="782" x2="408.0" y2="803.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="408.00,812.00 413.58,803.00 402.42,803.00" fill="#1A1A1A"/>
+<circle cx="32" cy="832" r="12" fill="#1A1A1A"/>
+<text x="32" y="837.04" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3</text>
+<text x="50" y="837.6" font-size="16" fill="#1A1A1A" font-weight="bold">Clear</text>
+<text x="50" y="857.6" font-size="16" fill="#1A1A1A" font-weight="bold">names</text>
+<rect x="150.0" y="815.0" width="120" height="34" rx="17.0" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+<text x="210" y="837.6" font-size="16" fill="#1A1A1A" text-anchor="middle">rainy days</text>
+<rect x="342.0" y="815.0" width="132" height="34" rx="17.0" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+<text x="408" y="837.6" font-size="16" fill="#1A1A1A" text-anchor="middle">umbrellas sold</text>
+<line x1="274" y1="832" x2="327.0" y2="832.0" stroke="#1F5FBF" stroke-width="3" stroke-linecap="round"/>
+<polygon points="338.00,832.00 327.00,825.18 327.00,838.82" fill="#1F5FBF"/>
+<circle cx="300.5" cy="832" r="10" fill="#1F5FBF"/>
+<line x1="295.29999999999995" y1="832" x2="305.70000000000005" y2="832" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.5" y1="826.8" x2="300.5" y2="837.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="210" y1="852" x2="210.0" y2="877.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="210.00,886.00 215.58,877.00 204.42,877.00" fill="#1A1A1A"/>
+<line x1="408" y1="852" x2="408.0" y2="877.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="408.00,886.00 413.58,877.00 402.42,877.00" fill="#1A1A1A"/>
+<circle cx="32" cy="908" r="12" fill="#1A1A1A"/>
+<text x="32" y="913.04" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">4</text>
+<text x="50" y="913.6" font-size="16" fill="#1A1A1A" font-weight="bold">Sort into</text>
+<text x="50" y="933.6" font-size="16" fill="#1A1A1A" font-weight="bold">boxes</text>
+<rect x="150.0" y="889.0" width="120" height="38" rx="8" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.8"/>
+<text x="210" y="913.6" font-size="16" fill="#1A1A1A" font-weight="bold" text-anchor="middle">weather</text>
+<line x1="274" y1="908" x2="327.0" y2="908.0" stroke="#1F5FBF" stroke-width="3" stroke-linecap="round"/>
+<polygon points="338.00,908.00 327.00,901.18 327.00,914.82" fill="#1F5FBF"/>
+<circle cx="300.5" cy="908" r="10" fill="#1F5FBF"/>
+<line x1="295.29999999999995" y1="908" x2="305.70000000000005" y2="908" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.5" y1="902.8" x2="300.5" y2="913.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<circle cx="301" cy="884" r="10" fill="#1A1A1A"/>
+<g transform="translate(293.38,876.38) scale(0.05952380952380952)"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z" fill="#FFFFFF" fill-rule="evenodd"/></g>
+<line x1="210" y1="930" x2="210.0" y2="953.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="210.00,962.00 215.58,953.00 204.42,953.00" fill="#1A1A1A"/>
+<text x="220" y="950.6" font-size="16" fill="#1A1A1A">too vague</text>
+<rect x="150" y="966" width="120" height="76" rx="8" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.8"/>
+<text x="210" y="990.6" font-size="16" fill="#1A1A1A" font-weight="bold" text-anchor="middle">rainfall</text>
+<rect x="160.0" y="1003.0" width="100" height="28" rx="14.0" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+<text x="210" y="1022.6" font-size="16" fill="#1A1A1A" text-anchor="middle">rainy days</text>
+<rect x="342" y="889" width="132" height="153" rx="8" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.8"/>
+<text x="408" y="970.6" font-size="16" fill="#1A1A1A" font-weight="bold" text-anchor="middle">umbrellas sold</text>
+<line x1="274" y1="1004" x2="327.0" y2="1004.0" stroke="#1F5FBF" stroke-width="3" stroke-linecap="round"/>
+<polygon points="338.00,1004.00 327.00,997.18 327.00,1010.82" fill="#1F5FBF"/>
+<circle cx="300.5" cy="1004" r="10" fill="#1F5FBF"/>
+<line x1="295.29999999999995" y1="1004" x2="305.70000000000005" y2="1004" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.5" y1="998.8" x2="300.5" y2="1009.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<circle cx="290" cy="980" r="10" fill="#1A1A1A"/>
+<g transform="translate(282.45,972.48) scale(0.05609756097560976)"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z" fill="#FFFFFF" fill-rule="evenodd"/></g>
+<circle cx="312" cy="980" r="10" fill="#1A1A1A"/>
+<g transform="translate(304.45,972.48) scale(0.05609756097560976)"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z" fill="#FFFFFF" fill-rule="evenodd"/></g>
+<text x="305" y="1032.6" font-size="16" fill="#1A1A1A" text-anchor="middle">asked</text>
+<text x="305" y="1050.6" font-size="16" fill="#1A1A1A" text-anchor="middle">twice</text>
+<line x1="307" y1="1059" x2="307.0" y2="1080.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="307.00,1089.00 312.58,1080.00 301.42,1080.00" fill="#1A1A1A"/>
+<circle cx="32" cy="1092" r="12" fill="#1A1A1A"/>
+<text x="32" y="1097.04" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">5</text>
+<text x="50" y="1097.6" font-size="16" fill="#1A1A1A" font-weight="bold">One paper,</text>
+<text x="50" y="1117.6" font-size="16" fill="#1A1A1A" font-weight="bold">one vote</text>
+<text x="50" y="1141.6" font-size="16" fill="#1A1A1A">70% needed</text>
+<rect x="166" y="1093.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<rect x="188" y="1093.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<rect x="210" y="1093.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<rect x="232" y="1093.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<rect x="254" y="1093.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<rect x="276" y="1093.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<rect x="298" y="1093.0" width="18" height="18" rx="0" fill="#1F5FBF" stroke="#1A1A1A" stroke-width="3"/>
+<rect x="320" y="1093.0" width="18" height="18" rx="0" fill="#C62828"/>
+<circle cx="356" cy="1102" r="10" fill="#1F5FBF"/>
+<line x1="350.79999999999995" y1="1102" x2="361.20000000000005" y2="1102" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="356" y1="1096.8" x2="356" y2="1107.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="372" y="1107.6" font-size="16" fill="#1A1A1A">7 of 8</text>
+<rect x="166" y="1127.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<rect x="188" y="1127.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<rect x="210" y="1127.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<rect x="232" y="1127.0" width="18" height="18" rx="0" fill="#C62828"/>
+<rect x="254" y="1127.0" width="18" height="18" rx="0" fill="#C62828"/>
+<circle cx="290" cy="1136" r="10" fill="#1A1A1A"/>
+<line x1="284.79999999999995" y1="1133.5" x2="295.20000000000005" y2="1133.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="290" y1="1129.08" x2="290" y2="1137.92" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="284.79999999999995" y1="1141" x2="295.20000000000005" y2="1141" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="306" y="1141.6" font-size="16" fill="#1A1A1A">disagree</text>
+<line x1="256" y1="478" x2="32" y2="478" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="32" y1="478" x2="32" y2="762" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="32" y1="762" x2="56.0" y2="762.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="65.00,762.00 56.00,756.42 56.00,767.58" fill="#1A1A1A"/>
+<line x1="420.02750000000003" y1="1102" x2="466" y2="1102" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="466" y1="1102" x2="466" y2="1240" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="466" y1="1240" x2="146" y2="1240" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<text x="91" y="1189.6" font-size="16" fill="#1A1A1A" font-weight="bold">Extra check</text>
+<text x="91" y="1210.6" font-size="16" fill="#1A1A1A">by Claude, on four maps</text>
+<line x1="146" y1="1240" x2="146" y2="1260" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="146" cy="1269" r="10" fill="#1A1A1A"/>
+<g transform="translate(138.45,1261.48) scale(0.05609756097560976)"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z" fill="#FFFFFF" fill-rule="evenodd"/></g>
+<line x1="146" y1="1280" x2="146.0" y2="1333.0" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="146.00,1342.00 151.58,1333.00 140.42,1333.00" fill="#1A1A1A"/>
+<line x1="231" y1="1240" x2="231" y2="1260" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="231" cy="1269" r="10" fill="#1A1A1A"/>
+<g transform="translate(223.38,1261.38) scale(0.05952380952380952)"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z" fill="#FFFFFF" fill-rule="evenodd"/></g>
+<text x="247" y="1274.6" font-size="16" fill="#1A1A1A">not drawn</text>
+<circle cx="183" cy="1314" r="12" fill="#1A1A1A"/>
+<text x="183" y="1319.04" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">6</text>
+<text x="201" y="1319.6" font-size="16" fill="#1A1A1A" font-weight="bold">Draw the map</text>
+<rect x="94.0" y="1345.0" width="104" height="38" rx="8" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.8"/>
+<text x="146" y="1369.6" font-size="16" fill="#1A1A1A" font-weight="bold" text-anchor="middle">rainfall</text>
+<rect x="268.0" y="1345.0" width="132" height="38" rx="8" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.8"/>
+<text x="334" y="1369.6" font-size="16" fill="#1A1A1A" font-weight="bold" text-anchor="middle">umbrellas sold</text>
+<rect x="91.0" y="1575.0" width="110" height="38" rx="8" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.8"/>
+<text x="146" y="1599.6" font-size="16" fill="#1A1A1A" font-weight="bold" text-anchor="middle">wind speed</text>
+<rect x="280.0" y="1569.0" width="108" height="50" rx="8" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.8"/>
+<text x="334" y="1589.6" font-size="16" fill="#1A1A1A" font-weight="bold" text-anchor="middle">umbrellas</text>
+<text x="334" y="1609.6" font-size="16" fill="#1A1A1A" font-weight="bold" text-anchor="middle">owned</text>
+<line x1="203" y1="1364" x2="248.0" y2="1364.0" stroke="#1F5FBF" stroke-width="7" stroke-linecap="round"/>
+<polygon points="265.00,1364.00 248.00,1353.46 248.00,1374.54" fill="#1F5FBF"/>
+<circle cx="217" cy="1364" r="10" fill="#1F5FBF"/>
+<line x1="211.79999999999995" y1="1364" x2="222.20000000000005" y2="1364" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="217" y1="1358.8" x2="217" y2="1369.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="205" y1="1594" x2="266.0" y2="1594.0" stroke="#C62828" stroke-width="3" stroke-linecap="round"/>
+<polygon points="277.00,1594.00 266.00,1587.18 266.00,1600.82" fill="#C62828"/>
+<circle cx="235.5" cy="1594" r="10" fill="#C62828"/>
+<line x1="230.29999999999995" y1="1594" x2="240.70000000000005" y2="1594" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<polyline points="364.00,1386.00 367.48,1392.19 370.72,1398.37 373.72,1404.54 376.48,1410.69 379.00,1416.83 381.28,1422.96 383.32,1429.07 385.12,1435.17 386.68,1441.26 388.00,1447.33 389.08,1453.39 389.92,1459.44 390.52,1465.47 390.88,1471.49 391.00,1477.50 390.88,1483.49 390.52,1489.47 389.92,1495.44 389.08,1501.39 388.00,1507.33 386.68,1513.26 385.12,1519.17 383.32,1525.07 381.28,1530.96 379.00,1536.83 376.48,1542.69 373.72,1548.54 370.72,1554.37 369.50,1556.48" fill="none" stroke="#1F5FBF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="364.00,1566.00 375.41,1559.89 363.60,1553.06" fill="#1F5FBF"/>
+<circle cx="391.0" cy="1477.5" r="10" fill="#1F5FBF"/>
+<line x1="385.79999999999995" y1="1477.5" x2="396.20000000000005" y2="1477.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<line x1="391.0" y1="1472.3" x2="391.0" y2="1482.7" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<polyline points="304.00,1566.00 300.52,1560.19 297.28,1554.37 294.28,1548.54 291.52,1542.69 289.00,1536.83 286.72,1530.96 284.68,1525.07 282.88,1519.17 281.32,1513.26 280.00,1507.33 278.92,1501.39 278.08,1495.44 277.48,1489.47 277.12,1483.49 277.00,1477.50 277.12,1471.49 277.48,1465.47 278.08,1459.44 278.92,1453.39 280.00,1447.33 281.32,1441.26 282.88,1435.17 284.68,1429.07 286.72,1422.96 289.00,1416.83 291.52,1410.69 294.28,1404.54 297.28,1398.37 298.75,1395.67" fill="none" stroke="#C62828" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="304.00,1386.00 292.76,1392.41 304.74,1398.92" fill="#C62828"/>
+<circle cx="277.0" cy="1477.5" r="10" fill="#C62828"/>
+<line x1="271.79999999999995" y1="1477.5" x2="282.20000000000005" y2="1477.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="334" y="1474.6" font-size="16" fill="#1A1A1A" text-anchor="middle">model’s</text>
+<text x="334" y="1494.6" font-size="16" fill="#1A1A1A" text-anchor="middle">guess</text>
+<g transform="translate(224.16,1364.12) scale(0.12)"><path d="M220.49,207.8,207.8,220.49a12,12,0,0,1-17,0l-56.57-56.57L115,214.08l-.13.33A15.84,15.84,0,0,1,100.26,224l-.78,0a15.82,15.82,0,0,1-14.41-11L32.8,52.92A15.95,15.95,0,0,1,52.92,32.8L213,85.07a16,16,0,0,1,1.41,29.8l-.33.13-50.16,19.27,56.57,56.56A12,12,0,0,1,220.49,207.8Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<line x1="235" y1="1395" x2="235" y2="1418" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="83" y="1418" width="158" height="138" rx="6" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.5"/>
+<text x="93" y="1441.6" font-size="16" fill="#1A1A1A" font-weight="bold">Papers behind it</text>
+<rect x="94" y="1457.0" width="18" height="18" rx="0" fill="#1F5FBF" stroke="#1A1A1A" stroke-width="3"/>
+<g transform="translate(116.40,1451.32) scale(0.115)"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<g transform="translate(147.56,1454.52) scale(0.06)"><path d="M100,56H40A16,16,0,0,0,24,72v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,100,56Zm0,80H40V72h60ZM216,56H156a16,16,0,0,0-16,16v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,216,56Zm0,80H156V72h60Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<line x1="168" y1="1461" x2="230" y2="1461" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="168" y1="1472" x2="212" y2="1472" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<rect x="94" y="1491.0" width="18" height="18" rx="0" fill="#1F5FBF"/>
+<g transform="translate(116.40,1485.32) scale(0.115)"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<g transform="translate(147.56,1488.52) scale(0.06)"><path d="M100,56H40A16,16,0,0,0,24,72v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,100,56Zm0,80H40V72h60ZM216,56H156a16,16,0,0,0-16,16v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,216,56Zm0,80H156V72h60Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<line x1="168" y1="1495" x2="230" y2="1495" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="168" y1="1506" x2="212" y2="1506" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<rect x="94" y="1525.0" width="18" height="18" rx="0" fill="#C62828"/>
+<g transform="translate(116.40,1519.32) scale(0.115)"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<g transform="translate(147.56,1522.52) scale(0.06)"><path d="M100,56H40A16,16,0,0,0,24,72v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,100,56Zm0,80H40V72h60ZM216,56H156a16,16,0,0,0-16,16v64a16,16,0,0,0,16,16h60v8a32,32,0,0,1-32,32,8,8,0,0,0,0,16,48.05,48.05,0,0,0,48-48V72A16,16,0,0,0,216,56Zm0,80H156V72h60Z" fill="#1A1A1A" fill-rule="evenodd"/></g>
+<line x1="168" y1="1529" x2="230" y2="1529" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+<line x1="168" y1="1540" x2="212" y2="1540" stroke="#BDBDBD" stroke-width="2" stroke-linecap="round"/>
+</svg>
