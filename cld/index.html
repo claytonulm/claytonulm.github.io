@@ -242,7 +242,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
     <p class="soft small">The rain variables and the votes are a made-up example.</p>
   </figure>
   <ol class="steps">
-    <li><span class="num">1</span><div><b>Find papers</b>I start with a PubMed search for open-access full texts, or with a fixed list, such as the included studies of a review.</div></li>
+    <li><span class="num">1</span><div><b>Find papers</b>I start with a PubMed search for open-access full texts, or with a fixed list, such as the included studies of a review. The tool sorts out papers whose abstract has no result on the topic and reads the others in full.</div></li>
     <li><span class="num">2</span><div><b>Read <span class="soft small">panel a</span></b>For each paper, a language model (Gemma 4 31B, open weights) writes down every finding as a cause, an effect, a direction and the sentence it rests on. A second pass checks each finding against the text.</div></li>
     <li><span class="num">3</span><div><b>Name <span class="soft small">panel a</span></b>Each variable is renamed so that the name says by itself what was measured.</div></li>
     <li><span class="num">4</span><div><b>Group <span class="soft small">panel b</span></b>Variables that measure the same thing go into one box. Each variable is tested: it moves or gets a box of its own if the name of the box does not truthfully say what was measured.</div></li>
@@ -321,7 +321,7 @@ details.more .in { padding: .2rem 0 1.4rem; } details.more .in > :first-child { 
   <div class="folds">
   <details class="more" id="papers"><summary>Where the papers come from</summary><div class="in">
   <ul class="plain">
-    <li>Specialty medicines: 298 papers with findings on the topic. A PubMed search found 783 papers, and the 399 with free full text were all read. 2,967 arrows from about 5,700 findings. Claude read the 177 solid arrows that came into its seven pictures against the papers: 102 held, and 75 were taken out. The map names them. The other arrows were not checked.</li>
+    <li>Specialty medicines: 298 papers with findings on the topic. A PubMed search found 783 papers, 399 of them with free full text. The tool sorted these by title and abstract and read the 299 that fit in full. 2,967 arrows from about 5,700 findings. Claude read the 177 solid arrows that came into its seven pictures against the papers: 102 held, and 75 were taken out. The map names them. The other arrows were not checked.</li>
     <li>Tobacco: 137 papers from the included studies of a published review. 929 arrows from about 1,900 findings. Claude read the 196 that a picture could show against the papers: 120 held, and only those were used for the pictures.</li>
     <li>Food labels: 66 papers with findings on the topic, out of 80 open-access papers drawn at random from a PubMed search. 1,008 arrows from about 1,700 findings. Claude read the 60 that a picture could show against the papers: 27 held, and only those were used for the pictures.</li>
     <li>Seagrass: 59 papers with findings on the topic, out of 80 open-access papers drawn at random from a PubMed search. 792 arrows from about 1,400 findings. Claude read the 78 that a picture could show against the papers: 33 held, and only those were used for the pictures.</li>
