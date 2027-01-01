@@ -126,7 +126,7 @@ function model(D, T) {
   const G = keyed(D.groups, "g"); M.groupsAt = bySide(G, "box", most); M.refused = D.refused || [];
   const low = new Set([...D.names, ...D.boxes.map(b => b.name)].flatMap(tokens).filter(w => small(w[0]) || !/\p{L}/u.test(w[0])).flatMap(w => [w, ...w.split("-")]));
   const lower = s => { const w = tokens(s)[0] || "", l = w && w[0].toLowerCase() + w.slice(1); return w && s.startsWith(w) && low.has(l) && !(w.length < 2 && w !== "A" || /^\.\s?\p{Ll}/u.test(s.slice(w.length)) && w.length < 4) && !/^\s+[A-Z][a-z]/.test(s.slice(w.length)) ? l + s.slice(w.length) : s; };
-  const V = D.names.filter(n => tokens(n).slice(1).some(w => small(w[0]) && w.length > 3)).map(n => " " + n + " "), alone = new Map(), stays = s => { if (!alone.has(s)) alone.set(s, V.some(n => n.includes(s))); return alone.get(s); };
+  const V = D.names.filter(n => tokens(n).slice(1).some(w => small(w[0]) && w.length > 3)).map(n => " " + n + " ").join("\n"), alone = new Map(), stays = s => { if (!alone.has(s)) alone.set(s, V.includes(s)); return alone.get(s); };
   const nice = s => { const big = /(?<=([\p{L}\d]+)[\s-]+)\p{Lu}\p{Ll}{2,}(?![\p{L}\d])/gu, n = s.replace(big, (w, before, at, all) => { const l = w.toLowerCase(), gap = all.slice(0, at).match(/[\s-]+$/)[0], next = all.slice(at + w.length).match(/^[\s-]+[\p{L}\d]+/u)?.[0]; return low.has(l) && !stays(before + gap + w) && !(next && stays(w + next)) ? l : w; }); return big.test(n) ? s : n; };
   const said = D.boxes.map(b => [nice(b.name), nice(b.card?.label || b.name)]);
   M.box = b => D.boxes[b]; M.card = b => D.boxes[b].card || {}; M.name = b => cap(said[b][0]); M.short = b => cap(said[b][1]); M.inText = b => lower(said[b][1]);
@@ -236,11 +236,12 @@ function model(D, T) {
       way: once(way), weak: D.boxes.map((_, b) => b).filter(b => D.boxes[b].drawn && (M.weak(b) || M.unclear(b))), refused: M.refused.filter(x => ok(x.s) && ok(x.t)).sort((a, b) => b.papers - a.papers || a.s - b.s || a.t - b.t), expected: M.expected.filter(x => !any.has(x.s + ">" + x.t) && !any.has(x.t + ">" + x.s)), paths: once(paths) };
   };
   const joined = s => { const p = parts(s), out = new Set(p); for (const g of fold(s).split(/\s+/)) { const q = parts(g); if (q.length > 1) out.add(q.join("")); } for (let i = 1; i < p.length; i++) if (p[i - 1].length < 3) out.add(p[i - 1] + p[i]); return [...out]; };
-  const Index = D.boxes.map((b, i) => ({ i, name: joined([b.name, M.card(i).label || "", ...(M.card(i).also_called || [])].join(" ")), vars: (b.vars || []).map(v => ({ n: v[0], papers: v[3], w: joined(D.names[v[0]] || "") })) })), Papers = D.papers.map((p, i) => ({ i, w: joined([p.author, p.title, p.year, p.name].filter(Boolean).join(" ")) }));
   const hit = (w, t) => w === t || stem(w) === stem(t) || t.length > 3 && w.startsWith(t);
-  const Groups = G.map(g => ({ g, w: joined(g.name) }));
+  let ready = null; const all = () => ready ||= (() => {
+  const Index = D.boxes.map((b, i) => ({ i, name: joined([b.name, M.card(i).label || "", ...(M.card(i).also_called || [])].join(" ")), vars: (b.vars || []).map(v => ({ n: v[0], papers: v[3], w: joined(D.names[v[0]] || "") })) })), Papers = D.papers.map((p, i) => ({ i, w: joined([p.author, p.title, p.year, p.name].filter(Boolean).join(" ")) }));
+  const Groups = G.map(g => ({ g, w: joined(g.name) })); return { Index, Papers, Groups }; })();
   M.find = typed => {
-    const q = [...new Set(fold(typed).split(/\s+/).flatMap(g => { const p = parts(g); return p.length > 1 ? [p.join("")] : p; }))]; if (!q.length) return { boxes: [], papers: [], groups: [], empty: true };
+    const q = [...new Set(fold(typed).split(/\s+/).flatMap(g => { const p = parts(g); return p.length > 1 ? [p.join("")] : p; }))]; if (!q.length) return { boxes: [], papers: [], groups: [], empty: true }; const { Index, Papers, Groups } = all();
     const every = W => q.every(t => W.some(w => hit(w, t))), B = [];
     for (const b of Index) {
       const inName = q.filter(t => b.name.some(w => hit(w, t))).length, V = b.vars.filter(v => q.every(t => v.w.some(w => hit(w, t)) || b.name.some(w => hit(w, t))) && (inName < q.length)), full = inName === q.length; if (!full && !V.length) continue;
